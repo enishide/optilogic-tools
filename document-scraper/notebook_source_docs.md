@@ -502,6 +502,35 @@ Please download the “Build your first Frog model.zip” file, save to your loc
 
 
 ---
+## Capacity Expansion (Network Optimization) | Optilogic
+**URL:** https://optilogic.com/resources/help-center/docs/capacity-expansion-network-optimization
+
+Capacity Expansion enables Cosmic Frog’s network optimization engine (Neo) to determine when, where, and how much additional capacity should be added across your supply chain while optimizing the entire network. It helps answer questions such as:
+Instead of manually deciding where capacity should be increased, you can define the available expansion options and their associated costs. During optimization, Neo evaluates whether expanding capacity is economically beneficial compared to other alternatives, such as using existing facilities, opening new facilities, adding new production lines, changing transportation flows, or accepting unmet demand.
+Capacity Expansion can be modeled for:
+This video briefly explains the Capacity Expansion feature and walks through a life-size example model:
+This model is also covered in the Capacity Expansion Example Model section further below, which includes a deeper dive into outputs and additional sensitivity analysis scenarios around demand.
+If you just want to get going with Capacity Expansion as quick as possible, follow these steps:
+Supply chain networks do not remain static. Demand changes, product mixes shift, and manufacturing or distribution requirements can move between regions. As a result, capacity that is sufficient today may not be sufficient in future periods.
+Without Capacity Expansion, future capacity is typically modeled by manually creating scenarios with different fixed capacity levels. This can require significant effort and may overlook lower-cost alternatives.
+Capacity Expansion lets Neo consider additional capacity as an optimization decision. You define the expansion options and their associated costs, and Neo determines whether an expansion is justified as part of the overall network solution.
+This allows capacity decisions to be evaluated together with sourcing, production, inventory, transportation, and facility decisions rather than in isolation.
+Use Capacity Expansion when additional capacity is a possible investment and you want Neo to determine whether, when, and how much capacity should be added.
+The following are common situations where Capacity Expansion may be appropriate:
+Capacity Expansion can be modeled for facility throughput capacity, facility storage capacity, work center throughput capacity, and user-defined variables.
+Rule of thumb question:Is additional capacity an option that Neo should decide on, rather than a change that I have already decided will happen?
+Capacity Expansion uses two input tables:
+The optimization process is:
+Defining Expansion Costs
+Capacity Expansion uses the Step Costs table to define available expansion levels and their associated costs.
+Each Step Costs definition contains one or more capacity thresholds and the cost associated with reaching that threshold.
+During optimization, Neo evaluates these cost tiers and selects the option that minimizes overall network cost.
+For example:
+This set of capacity threshold and associated expansion cost steps s
+…（省略）
+
+
+---
 ## Categorizing Anura Tables | Optilogic
 **URL:** https://optilogic.com/resources/help-center/docs/categorizing-anura-tables
 
@@ -1614,6 +1643,7 @@ In this documentation we are mainly following along with the Greenfield App that
 
 Cyclo is Optilogic’s new Multi Echelon Inventory Optimization (MEIO) engine within Cosmic Frog. It helps supply chain teams determine where safety stock should be held across a network, how much is needed at each stage, and how service levels impact total safety stock cost and responsiveness.
 This video gives a quick overview of how to use Cyclo; it uses the Demo Model described further down in this documentation:
+Beyond the base safety-stock optimization, Cyclo can explode end-product demand into component demand through bills of materials and respect a facility's storage capacity. Both of these are optional and are switched on through existing input tables; they are described in the sections after Understanding Cyclo Outputs.
 Quick Start
 If you just want to get going with Cyclo as quick as possible, follow these steps:
 Set the Technology Filter at the top in Cosmic Frog to only show tables and fields used by Cyclo
@@ -1625,11 +1655,12 @@ Transportation Policies – set Transport Times
 Inventory Policies
 Customer Orders or Customer Order Profiles
 Inventory Settings – set Target Service Level and Service Type
-Model Settings – set Inventory Carrying Cost Percentage
+Model Settings – set Model Start Date, Model End Date, and Inventory Carrying Cost Percentage
+Optionally populate the tables that switch on additional features: Production Policies + Bills of Materials (production and components), and Storage Capacity on Facilities
 Validate the model to ensure lead times, sourcing relationships, and units of measure are complete and consistent.
 Create one or more scenarios to compare service levels, lead times, sourcing strategies, or network configurations.
 Run Cyclo from the Run Settings window by selecting the desired scenarios.
-Review results in the Inventory Network Summary and Inventory Safety Stock Summary tables.
+Review results in the Inventory Network Summary and Inventory Safety Stock Summary tables. Also check the Inventory Validation Error Report for dropped rows and unreachable demand.
 Compare total safety stock, holding cost, and inventory positioning across scenarios to evaluate network-wide trade-offs.
 What is MEIO?
 Multi Echelon Inventory Optimization (MEIO) is a planning approach used to optimize safety stock across an entire supply chain network.
@@ -1640,21 +1671,7 @@ Cyclo helps organizations answer key supply chain questions such as:
 Where should safety stock be held?
 How much safety stock is actually needed?
 Which facilities should buffer variability?
-How do lead times affect safety stock requirements?
-How can service levels be maintained while reducing cost?
-By optimizing safety stock placement across the entire network, Cyclo can help organizations:
-Reduce total inventory carrying costs
-Improve customer service performance
-Reduce duplicated safety stock
-Increase resilience to variability
-Better understand network bottlenecks
-Cyclo is especially valuable for:
-Complex global supply chains
-Distribution-heavy operations
-Networks with uncertain demand
-Cyclo vs. Dendro
-Both Cyclo and Dendro support inventory optimization workflows in Cosmic Frog, but they are designed for different planning problems.
-I
+How do lead times affect safety stock r
 …（省略）
 
 
