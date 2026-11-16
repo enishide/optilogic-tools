@@ -11,6 +11,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -1219,6 +1220,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -1589,6 +1591,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -9748,7 +9751,7 @@ and demand variability
 to determine the optimal inventory strategy across the network.
 Without MEIO, organizations often duplicate safety stock across multiple locations and optimize inventory independently at each node. Cyclo instead evaluates the network holistically and strategically concentrates inventory where it is most cost-effective, while achieving the required service level.
 Cyclo Inputs and Outputs Summary
-The following diagram summarizes the inputs and outputs of the Cyclo engine; they will be covered in more detail in the Cyclo in Cosmic Frog section that follows.
+The following diagram summarizes the main inputs and outputs of the Cyclo engine. These and additional optional inputs, will be covered in more detail in the Cyclo in Cosmic Frog section that follows.
 Cyclo in Cosmic Frog
 The following workflow provides a step-by-step approach for configuring and running Cyclo.
 Step 1 – Populate Input Tables
@@ -9766,6 +9769,8 @@ Products Table
 Good to know
 The Unit Value set on the Products table is a global value, which can be overwritten by product-location specific values using the Unit Value field on the Inventory Policies table.
 Facilities Table
+Production Policies and Bills of Materials Tables
+A Production Policies row says a facility makes a product. With a BOM Name specified the product's demand at that facility is exploded into demand for the BOM's components for which recipes specified on the Bills of Materials table are used. A row without a BOM Name means the facility provides the product without consuming components, i.e. component supply is not included in the modelling scope.
 Inventory Policies Table
 Pro tip
 A blank Product Name (or "all") makes the row apply to every product at the facility.
@@ -9813,7 +9818,7 @@ Demand data is available
 Units of measure are consistent
 You can also use Cosmic Frog’s Integrity Checker and filter the results where the Relevant Technology field contains Cyclo.
 Step 3 – Run Cyclo
-Once the model has been built, you can optionally configure additional scenarios to run. Here 1 additional scenario is added besides the Baseline:
+Once the model has been built, you can optionally configure additional scenarios to run. Here 1 additional scenario is added in addition to the Baseline:
 The Baseline scenario does not contain any scenario items; it will use all the data of the input tables as is. Note that the Technology has been switched to Cyclo, indicated by the light blue Cyclo icon to the right of the scenario name.
 A scenario named “Baseline - Service Type 2 has been added. It contains 1 scenario item named “Set Service Type”, which changes the Service Type (set to Type 1 in the Inventory Settings table) to Type 2. It is configured as follows:
 Table Name is set to Inventory Settings, since this is the table on which we want to change some data.
@@ -9910,8 +9915,18 @@ Which nodes drive most inventory holding cost?
 How sensitive are results to service levels?
 Pro tip
 Safety stock reductions at one location may increase safety stock elsewhere. Always evaluate total network impact rather than isolated node improvements.
-Best Practices
-Start with Clean Data
+Cyclo to Throg
+The Cyclo to Throg system utility copies the inventory policies from a Cyclo scenario's Inventory Safety Stock Summary into a new or existing Throg (simulation engine) scenario in the same model, so Cyclo's recommended policies can be tested under Throg's full day-by-day operational model (production, transportation capacity, business calendars):
+In the Utilities module, click on the Cyclo To Throg Scenario Generator utility to open it. It is located in System Utilities > Helpers.
+Choose a Resource Size for the utility to use when running. Typically, leaving it at the default value of Mini will be sufficient.
+A Timeout can be set, this is the number of minutes after which the utility will stop running if not finished by then. The default is 60.
+Choose the Cyclo scenario to use the outputs of from the drop-down list.
+Type the name for the new Throg scenario that will be created by the utility into the Throg Scenario Name textbox.
+When all inputs are configured, click on Run Utility to start generating the new Throg scenario.
+Pro tip
+If you had disabled all technologies except Cyclo in the Technology Filter, then you need to now turn on Throg in addition to see all Throg inputs and the Throg scenario created by the utility.
+For every stocking row in the Cyclo outputs, the utility writes one Throg Inventory Policies row: Simulation Policy (R,Q or s,S), Simulation Policy Value 1 and 2 (Policy Value 1 and 2), Initial Inventory (the Safety Stock) and Quoted Time To Fill (Net Replenishment Time plus the longest outbound Transport Time). The rows are written with Status Exclude and tagged in Notes, then switched on through a scenario-item pair for the Throg scenario, so the conversion is traceable and reversible. Where the model has none yet, it also derives Customer Fulfillment Policies, Replenishment Policies and Production Policies from the Transportation Policies lanes, and sets Number Of Replications for the Throg scenario.
+The conversion is one-way and not period-aware: run it on a single-period Cyclo scenario.
 Safety stock optimization quality depends heavily on the quality of the data.
 Recommended practices:
 Validate lead times
@@ -10144,7 +10159,7 @@ and demand variability
 to determine the optimal inventory strategy across the network.
 Without MEIO, organizations often duplicate safety stock across multiple locations and optimize inventory independently at each node. Cyclo instead evaluates the network holistically and strategically concentrates inventory where it is most cost-effective, while achieving the required service level.
 Cyclo Inputs and Outputs Summary
-The following diagram summarizes the inputs and outputs of the Cyclo engine; they will be covered in more detail in the Cyclo in Cosmic Frog section that follows.
+The following diagram summarizes the main inputs and outputs of the Cyclo engine. These and additional optional inputs, will be covered in more detail in the Cyclo in Cosmic Frog section that follows.
 Cyclo in Cosmic Frog
 The following workflow provides a step-by-step approach for configuring and running Cyclo.
 Step 1 – Populate Input Tables
@@ -10162,6 +10177,8 @@ Products Table
 Good to know
 The Unit Value set on the Products table is a global value, which can be overwritten by product-location specific values using the Unit Value field on the Inventory Policies table.
 Facilities Table
+Production Policies and Bills of Materials Tables
+A Production Policies row says a facility makes a product. With a BOM Name specified the product's demand at that facility is exploded into demand for the BOM's components for which recipes specified on the Bills of Materials table are used. A row without a BOM Name means the facility provides the product without consuming components, i.e. component supply is not included in the modelling scope.
 Inventory Policies Table
 Pro tip
 A blank Product Name (or "all") makes the row apply to every product at the facility.
@@ -10209,7 +10226,7 @@ Demand data is available
 Units of measure are consistent
 You can also use Cosmic Frog’s Integrity Checker and filter the results where the Relevant Technology field contains Cyclo.
 Step 3 – Run Cyclo
-Once the model has been built, you can optionally configure additional scenarios to run. Here 1 additional scenario is added besides the Baseline:
+Once the model has been built, you can optionally configure additional scenarios to run. Here 1 additional scenario is added in addition to the Baseline:
 The Baseline scenario does not contain any scenario items; it will use all the data of the input tables as is. Note that the Technology has been switched to Cyclo, indicated by the light blue Cyclo icon to the right of the scenario name.
 A scenario named “Baseline - Service Type 2 has been added. It contains 1 scenario item named “Set Service Type”, which changes the Service Type (set to Type 1 in the Inventory Settings table) to Type 2. It is configured as follows:
 Table Name is set to Inventory Settings, since this is the table on which we want to change some data.
@@ -10306,8 +10323,18 @@ Which nodes drive most inventory holding cost?
 How sensitive are results to service levels?
 Pro tip
 Safety stock reductions at one location may increase safety stock elsewhere. Always evaluate total network impact rather than isolated node improvements.
-Best Practices
-Start with Clean Data
+Cyclo to Throg
+The Cyclo to Throg system utility copies the inventory policies from a Cyclo scenario's Inventory Safety Stock Summary into a new or existing Throg (simulation engine) scenario in the same model, so Cyclo's recommended policies can be tested under Throg's full day-by-day operational model (production, transportation capacity, business calendars):
+In the Utilities module, click on the Cyclo To Throg Scenario Generator utility to open it. It is located in System Utilities > Helpers.
+Choose a Resource Size for the utility to use when running. Typically, leaving it at the default value of Mini will be sufficient.
+A Timeout can be set, this is the number of minutes after which the utility will stop running if not finished by then. The default is 60.
+Choose the Cyclo scenario to use the outputs of from the drop-down list.
+Type the name for the new Throg scenario that will be created by the utility into the Throg Scenario Name textbox.
+When all inputs are configured, click on Run Utility to start generating the new Throg scenario.
+Pro tip
+If you had disabled all technologies except Cyclo in the Technology Filter, then you need to now turn on Throg in addition to see all Throg inputs and the Throg scenario created by the utility.
+For every stocking row in the Cyclo outputs, the utility writes one Throg Inventory Policies row: Simulation Policy (R,Q or s,S), Simulation Policy Value 1 and 2 (Policy Value 1 and 2), Initial Inventory (the Safety Stock) and Quoted Time To Fill (Net Replenishment Time plus the longest outbound Transport Time). The rows are written with Status Exclude and tagged in Notes, then switched on through a scenario-item pair for the Throg scenario, so the conversion is traceable and reversible. Where the model has none yet, it also derives Customer Fulfillment Policies, Replenishment Policies and Production Policies from the Transportation Policies lanes, and sets Number Of Replications for the Throg scenario.
+The conversion is one-way and not period-aware: run it on a single-period Cyclo scenario.
 Safety stock optimization quality depends heavily on the quality of the data.
 Recommended practices:
 Validate lead times
@@ -10496,7 +10523,17 @@ When an option that is available to more than 1 table type is changed for 1 type
 Next, we have a look at the scenario indicators mentioned under bullet 2b above:
 The Facilities table has a blue scenario indicator with it.
 Hovering over the indicator brings up a tooltip which states there was a validation issue related to this table reported in at least 1 scenario. The highest severity of any errors is stated too, which is 1 (minor) here. The severity range for scenario errors if from 0 (lowest) to 3 (highest).
-Clicking on this pop-out icon will open the Scenario Errors pane on the right-hand side of the screen. On that pane, you can dig into the details of the reported scenario errors more and from there can optionally open the Validation Error Report output table the error is listed in. See also the Understanding the Validation Error Report article.
+Clicking on this pop-out icon will open the Scenario Errors pane on the right-hand side of the screen, where you can dig into the details of the reported scenario errors more and from there can optionally open the Validation Error Report output table the error is listed in:
+The Scenario Errors pane opens on the right-hand side after clicking on the pop-out icon in the tooltip.
+You can choose the scenario for which to review scenario errors from the drop-down list.
+Optionally, toggle the Include Information Alerts ON and OFF (default is ON).
+Click on the grid icon to open the Validation Error Report on which the scenario error(s) can be further examined. The Validation Error Report of the technology the scenario was run with will be opened, e.g. Optimization Validation Error Report for Neo, Transportation Validation Error Report for Hopper, etc. If a scenario has been run with multiple technologies, the technology currently assigned to the scenario will be used.
+Use the Search box to filter the list of errors down to those containing the search text.
+Use the severity filter to only show errors of a specific severity.
+At the top of the errors list, it is summarized which table and which scenario the listed error(s) apply to.
+The errors are listed by technology; if only a subset of the technologies is enabled in the Technology Filter, then only those will be listed here.
+Each error type for the selected table and scenario will be listed as a line item (only 1 here). They can be expanded and collapsed by using the caret icon.
+When expanded, details of the scenario error are shown.
 Using the Technology Filter and Visibility Options Together
 The Technology Filter and Visibility Options both control which tables and columns are shown, and they combine — only tables/columns that satisfy every active filter appear.
 For example, with only Neo enabled and Show Required Columns Only, Show Populated Tables Only, and Show Populated Columns Only all ON: the tables list shows only tables that are both required for Neo and populated, and each grid shows only columns that are both required for Neo and populated. Because these filters combine, a table or column that is genuinely required for Neo could still be hidden if it is not populated yet — worth remembering when something seems to be missing.
@@ -10849,7 +10886,17 @@ When an option that is available to more than 1 table type is changed for 1 type
 Next, we have a look at the scenario indicators mentioned under bullet 2b above:
 The Facilities table has a blue scenario indicator with it.
 Hovering over the indicator brings up a tooltip which states there was a validation issue related to this table reported in at least 1 scenario. The highest severity of any errors is stated too, which is 1 (minor) here. The severity range for scenario errors if from 0 (lowest) to 3 (highest).
-Clicking on this pop-out icon will open the Scenario Errors pane on the right-hand side of the screen. On that pane, you can dig into the details of the reported scenario errors more and from there can optionally open the Validation Error Report output table the error is listed in. See also the Understanding the Validation Error Report article.
+Clicking on this pop-out icon will open the Scenario Errors pane on the right-hand side of the screen, where you can dig into the details of the reported scenario errors more and from there can optionally open the Validation Error Report output table the error is listed in:
+The Scenario Errors pane opens on the right-hand side after clicking on the pop-out icon in the tooltip.
+You can choose the scenario for which to review scenario errors from the drop-down list.
+Optionally, toggle the Include Information Alerts ON and OFF (default is ON).
+Click on the grid icon to open the Validation Error Report on which the scenario error(s) can be further examined. The Validation Error Report of the technology the scenario was run with will be opened, e.g. Optimization Validation Error Report for Neo, Transportation Validation Error Report for Hopper, etc. If a scenario has been run with multiple technologies, the technology currently assigned to the scenario will be used.
+Use the Search box to filter the list of errors down to those containing the search text.
+Use the severity filter to only show errors of a specific severity.
+At the top of the errors list, it is summarized which table and which scenario the listed error(s) apply to.
+The errors are listed by technology; if only a subset of the technologies is enabled in the Technology Filter, then only those will be listed here.
+Each error type for the selected table and scenario will be listed as a line item (only 1 here). They can be expanded and collapsed by using the caret icon.
+When expanded, details of the scenario error are shown.
 Using the Technology Filter and Visibility Options Together
 The Technology Filter and Visibility Options both control which tables and columns are shown, and they combine — only tables/columns that satisfy every active filter appear.
 For example, with only Neo enabled and Show Required Columns Only, Show Populated Tables Only, and Show Populated Columns Only all ON: the tables list shows only tables that are both required for Neo and populated, and each grid shows only columns that are both required for Neo and populated. Because these filters combine, a table or column that is genuinely required for Neo could still be hidden if it is not populated yet — worth remembering when something seems to be missing.
@@ -16991,7 +17038,9 @@ User clicked on the expand icon for the model activity listed at the top of the 
 The log of the Copy Scenarios to a model utility activity is shown.
 User has the option to download this log as a text file by clicking on the icon with the arrow pointing downwards or copying the text of the log to the clipboard by clicking on the icon with the 2 squares.
 Users will not only see activities related to running utilities in the Model Activity list. Other actions that are executed within Cosmic Frog will be listed here too, like for example when user has geocoded locations by using the Geocode tool on the Customers / Facilities / Suppliers tables or when user makes a change in a master table and chooses to cascade these changes to other tables.
-Please note that the following System Utilities have separate Help Articles where they are explained in more detail:
+Please note that the following System Utilities have separate (sections in) Help Articles where they are explained in more detail:
+The Cyclo to Throg Scenario Generator utility is covered in the Cyclo to Throg section of the Getting Started with Cyclo article
+Customizing Existing & Creating New Utilities
 The utilities that are available in the Resource Library can be downloaded by users and then customized to fit the user’s specific needs. Examples are to change the logic of a data transformation, apply similar logic but to a different table, etc. Or users may even build their own utilities entirely. If a user updates a utility or creates a new one, they can share these back with other users so they can benefit from them as well.
 Utilities are Python scripts that contain a specific structure which will be explained in this section. They can be edited directly in the Atlas application on the Optilogic platform or users can download the Python file that is being used as a starting point and edit it using an IDE (Integrated Development Environment) installed on their computer. A rich text editor geared towards coding, like for example Visual Studio Code, will work fine too for most. An advantage of working locally is that user can take advantage of code completion features (auto-completion while typing, showing what arguments functions need, catch incorrect syntax/names, etc.) by installing an extension package like for example IntelliSense (for Visual Studio Code). The screenshots of the Python files underlying the utilities that follow in this documentation are taken while working with them in Visual Studio Code locally and on a machine that has the IntelliSense extension package installed.
 A great resource on how to write Python scripts for Cosmic Frog models is this “Scripting with Cosmic Frog” video. In this video, the cosmicfrog Python library, which adds specific functionality to the existing Python features to work with Cosmic Frog models, is covered in some detail.
@@ -17166,7 +17215,9 @@ User clicked on the expand icon for the model activity listed at the top of the 
 The log of the Copy Scenarios to a model utility activity is shown.
 User has the option to download this log as a text file by clicking on the icon with the arrow pointing downwards or copying the text of the log to the clipboard by clicking on the icon with the 2 squares.
 Users will not only see activities related to running utilities in the Model Activity list. Other actions that are executed within Cosmic Frog will be listed here too, like for example when user has geocoded locations by using the Geocode tool on the Customers / Facilities / Suppliers tables or when user makes a change in a master table and chooses to cascade these changes to other tables.
-Please note that the following System Utilities have separate Help Articles where they are explained in more detail:
+Please note that the following System Utilities have separate (sections in) Help Articles where they are explained in more detail:
+The Cyclo to Throg Scenario Generator utility is covered in the Cyclo to Throg section of the Getting Started with Cyclo article
+Customizing Existing & Creating New Utilities
 The utilities that are available in the Resource Library can be downloaded by users and then customized to fit the user’s specific needs. Examples are to change the logic of a data transformation, apply similar logic but to a different table, etc. Or users may even build their own utilities entirely. If a user updates a utility or creates a new one, they can share these back with other users so they can benefit from them as well.
 Utilities are Python scripts that contain a specific structure which will be explained in this section. They can be edited directly in the Atlas application on the Optilogic platform or users can download the Python file that is being used as a starting point and edit it using an IDE (Integrated Development Environment) installed on their computer. A rich text editor geared towards coding, like for example Visual Studio Code, will work fine too for most. An advantage of working locally is that user can take advantage of code completion features (auto-completion while typing, showing what arguments functions need, catch incorrect syntax/names, etc.) by installing an extension package like for example IntelliSense (for Visual Studio Code). The screenshots of the Python files underlying the utilities that follow in this documentation are taken while working with them in Visual Studio Code locally and on a machine that has the IntelliSense extension package installed.
 A great resource on how to write Python scripts for Cosmic Frog models is this “Scripting with Cosmic Frog” video. In this video, the cosmicfrog Python library, which adds specific functionality to the existing Python features to work with Cosmic Frog models, is covered in some detail.
@@ -17597,6 +17648,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -18551,6 +18603,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -18653,6 +18706,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -21063,6 +21117,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -21085,6 +21140,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -21106,6 +21162,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -21950,6 +22007,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -22838,6 +22896,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -24747,12 +24806,40 @@ A complete list of the tables and fields within each table can be downloaded loc
 Transportation lanes are a necessary part of any supply chain. These lanes represent how product flows throughout our supply chain. In network optimization, transportation lanes are often referred to as arcs or edges.
 In general, lanes in our supply chain are generated from the transportation policies and sourcing policies provided in our data tables.
 Transportation policies are stored in the TransportationPolicies table. Sourcing policies are stored in the following tables:
+CustomerFulfillmentPolicies
+ReplenishmentPolicies
+ProcurementPolicies
 From the data in these tables, the software automatically generates the lanes (i.e. arcs or edges) in our network before sending it to the optimization solver. We can control how these lanes are generated as a parameter of our Neo model.
 Neo models can follow 4 different lane creation policies:
+Transportation policy lanes only
+Sourcing policy lanes only
+Intersection
+Union
+Transportation policy lanes only
 If the “Transportation Policy Lanes Only” rule is selected, Cosmic Frog will only generate transportation lanes based on data in the TransportationPolicies table. If a lane between two sites is not explicitly defined here, product will not be able to directly flow between those sites. Note that any additional information specified in a Sourcing Policy table (unit cost, policy rule etc.) will still be respected for the lane so long as it exists in the Transportation Policies table.
+Sourcing policy lanes only
 If the “Sourcing Policy Lanes Only” rule is selected, Cosmic Frog will only generate transportation lanes based on data in the Sourcing tables. Even if an origin-destination path is defined in the TransportationPolicies table, product will not be able to flow via this lane unless there is a specific sourcing policy defining how the destination site gets product from the origin site. Note that any additional information specified in a Transportation Policies table (cost, policy rule, multiple modes etc.) will still be respected for the lane so long as it exists in a Sourcing Policy table.
+Intersection
 If the “Intersection” rule is selected, Cosmic Frog will only generate transportation lanes if they are defined in both the transportation policy table and one of the sourcing policy tables.
-For users converting models from Supply Chain Guru©, the default SCG© lane creation rule is “Intersection”.
+If the “Union” rule is selected, Cosmic Frog will generate transportation lanes if they are defined in either the transportation policy table or one of the sourcing policy tables.
+Transportation lanes are a necessary part of any supply chain. These lanes represent how product flows throughout our supply chain. In network optimization, transportation lanes are often referred to as arcs or edges.
+In general, lanes in our supply chain are generated from the transportation policies and sourcing policies provided in our data tables.
+Transportation policies are stored in the TransportationPolicies table. Sourcing policies are stored in the following tables:
+CustomerFulfillmentPolicies
+ReplenishmentPolicies
+ProcurementPolicies
+From the data in these tables, the software automatically generates the lanes (i.e. arcs or edges) in our network before sending it to the optimization solver. We can control how these lanes are generated as a parameter of our Neo model.
+Neo models can follow 4 different lane creation policies:
+Transportation policy lanes only
+Sourcing policy lanes only
+Intersection
+Union
+Transportation policy lanes only
+If the “Transportation Policy Lanes Only” rule is selected, Cosmic Frog will only generate transportation lanes based on data in the TransportationPolicies table. If a lane between two sites is not explicitly defined here, product will not be able to directly flow between those sites. Note that any additional information specified in a Sourcing Policy table (unit cost, policy rule etc.) will still be respected for the lane so long as it exists in the Transportation Policies table.
+Sourcing policy lanes only
+If the “Sourcing Policy Lanes Only” rule is selected, Cosmic Frog will only generate transportation lanes based on data in the Sourcing tables. Even if an origin-destination path is defined in the TransportationPolicies table, product will not be able to flow via this lane unless there is a specific sourcing policy defining how the destination site gets product from the origin site. Note that any additional information specified in a Transportation Policies table (cost, policy rule, multiple modes etc.) will still be respected for the lane so long as it exists in a Sourcing Policy table.
+Intersection
+If the “Intersection” rule is selected, Cosmic Frog will only generate transportation lanes if they are defined in both the transportation policy table and one of the sourcing policy tables.
 If the “Union” rule is selected, Cosmic Frog will generate transportation lanes if they are defined in either the transportation policy table or one of the sourcing policy tables.
 
 
@@ -25253,6 +25340,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -25707,6 +25795,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -25730,6 +25819,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -25891,6 +25981,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -25912,6 +26003,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -25933,6 +26025,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -25954,6 +26047,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -25975,6 +26069,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -25996,6 +26091,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -26017,6 +26113,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -26038,6 +26135,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.

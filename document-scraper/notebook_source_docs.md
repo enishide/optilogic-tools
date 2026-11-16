@@ -11,6 +11,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -477,6 +478,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -655,6 +657,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -2422,6 +2425,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -2511,6 +2515,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -2549,6 +2554,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -2808,6 +2814,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -2830,6 +2837,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -2851,6 +2859,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -2960,6 +2969,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -3077,6 +3087,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -3612,13 +3623,30 @@ A complete list of the tables and fields within each table can be downloaded loc
 Transportation lanes are a necessary part of any supply chain. These lanes represent how product flows throughout our supply chain. In network optimization, transportation lanes are often referred to as arcs or edges.
 In general, lanes in our supply chain are generated from the transportation policies and sourcing policies provided in our data tables.
 Transportation policies are stored in the TransportationPolicies table. Sourcing policies are stored in the following tables:
+CustomerFulfillmentPolicies
+ReplenishmentPolicies
+ProcurementPolicies
 From the data in these tables, the software automatically generates the lanes (i.e. arcs or edges) in our network before sending it to the optimization solver. We can control how these lanes are generated as a parameter of our Neo model.
 Neo models can follow 4 different lane creation policies:
+Transportation policy lanes only
+Sourcing policy lanes only
+Intersection
+Union
+Transportation policy lanes only
 If the “Transportation Policy Lanes Only” rule is selected, Cosmic Frog will only generate transportation lanes based on data in the TransportationPolicies table. If a lane between two sites is not explicitly defined here, product will not be able to directly flow between those sites. Note that any additional information specified in a Sourcing Policy table (unit cost, policy rule etc.) will still be respected for the lane so long as it exists in the Transportation Policies table.
+Sourcing policy lanes only
 If the “Sourcing Policy Lanes Only” rule is selected, Cosmic Frog will only generate transportation lanes based on data in the Sourcing tables. Even if an origin-destination path is defined in the TransportationPolicies table, product will not be able to flow via this lane unless there is a specific sourcing policy defining how the destination site gets product from the origin site. Note that any additional information specified in a Transportation Policies table (cost, policy rule, multiple modes etc.) will still be respected for the lane so long as it exists in a Sourcing Policy table.
+Intersection
 If the “Intersection” rule is selected, Cosmic Frog will only generate transportation lanes if they are defined in both the transportation policy table and one of the sourcing policy tables.
-For users converting models from Supply Chain Guru©, the default SCG© lane creation rule is “Intersection”.
 If the “Union” rule is selected, Cosmic Frog will generate transportation lanes if they are defined in either the transportation policy table or one of the sourcing policy tables.
+Transportation lanes are a necessary part of any supply chain. These lanes represent how product flows throughout our supply chain. In network optimization, transportation lanes are often referred to as arcs or edges.
+In general, lanes in our supply chain are generated from the transportation policies and sourcing policies provided in our data tables.
+Transportation policies are stored in the TransportationPolicies table. Sourcing policies are stored in the following tables:
+CustomerFulfillmentPolicies
+ReplenishmentPolicies
+ProcurementPolicies
+
+…（省略）
 
 
 ---
@@ -3779,6 +3807,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -3908,6 +3937,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -3931,6 +3961,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -4078,6 +4109,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -4099,6 +4131,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -4120,6 +4153,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -4141,6 +4175,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -4162,6 +4197,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -4183,6 +4219,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -4204,6 +4241,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
@@ -4225,6 +4263,7 @@ Fast, AI-driven supply chain decision orchestration for every individual and tea
 Model, optimize, and simulate even the most complex supply chains at scale and trade off cost, service, risk, and sustainability.
 Eliminate data challenges with AI-automated cleansing and workflow orchestration for decision-ready intelligence instantly.
 Optilogic's breakthrough agentic AI system for supply chain design — compresses months of supply chain design work into a single day.
+An always-on picture of your supply chain, ready for any question, so tough decisions get tested in hours, not weeks.
 Purpose-built apps for every stakeholder — Deploy across your entire organization today. Act on insights from day one.
 Stay updated on the latest from Optilogic.
 Enhance your skills with our hands-on training sessions and courses.
