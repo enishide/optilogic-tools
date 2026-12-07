@@ -21,8 +21,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -1059,7 +1061,6 @@ If you have any questions or concerns about this upcoming Anura upgrade, please 
 ## Anura 2.8 Upgrade Information | Optilogic
 **URL:** https://optilogic.com/resources/help-center/docs/anura-2-8-upgrade-information
 
-Anura 2.8 Upgrade Information
 With the 2.8 version of Anura there are quite a few new tables and columns being added, along with a small number of existing columns that have been renamed. These updates enable new features including, but not limited to, the following:
 - Time window support for HOPPER
 - Detailed rate structures for HOPPER
@@ -1673,8 +1674,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Watch the video to learn how to create, manage and hyperscale scenarios:
 
 
@@ -2011,7 +2014,6 @@ Complex optimization models may require more CPU cores to solve quickly and larg
 ## Comparing Cosmic Frog to Other Supply Chain Design Software | Optilogic
 **URL:** https://optilogic.com/resources/help-center/docs/comparing-cosmic-frog-to-other-supply-chain-design-software
 
-Comparing Cosmic Frog to Other Supply Chain Design Software
 If this isn’t your first time using a supply chain design software, then take heart: the transition to Cosmic Frog is a smooth one. There are a few key differences worth noting below:
 Similar functionality but with different table names
 Most of these changes will be self-explanatory – if you used to write Customer Sourcing Policies you will now put similar data in a table called Customer Fulfillment Policies. Others may become easier to see over time — instead of many tables to create process logic you can enter everything you need in one table.
@@ -2023,7 +2025,6 @@ Do you really need a corresponding transportation policy for every sourcing poli
 We put the power in you, the user’s, hands. Simply change the lane creation rule and you can ensure that your model builds and solves the way you want.
 Similar tables, but they work a bit differently
 We split inventory policies into three sections because we believe there is a lot going on when you process how to model inventory in your models, especially when you process inventory in simulation. Other than that, we cleaned up the table structure, why enter data in multiple tables if you don’t need to? Where possible we streamlined the table structure to make it easier to enter your data.
-Comparing Cosmic Frog to Other Supply Chain Design Software
 If this isn’t your first time using a supply chain design software, then take heart: the transition to Cosmic Frog is a smooth one. There are a few key differences worth noting below:
 Similar functionality but with different table names
 Most of these changes will be self-explanatory – if you used to write Customer Sourcing Policies you will now put similar data in a table called Customer Fulfillment Policies. Others may become easier to see over time — instead of many tables to create process logic you can enter everything you need in one table.
@@ -2162,8 +2163,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Watch the video to learn how to connect your data tool of choice directly to your Optilogic model:
 
 
@@ -2640,6 +2643,18 @@ Finally, the following screenshot shows what it looks like when the Integrity Ch
 - The green checkmark icon as opposed to the red exclamation mark icon when errors have been found.
 - Total errors and tables with errors both are 0.
 - The text “No Validation Errors Found” in the lower part of the Integrity Checker.
+Integrity Checker and the Technology Filter
+It is helpful to use the Technology Filter in the top toolbar of Cosmic Frog when using the Integrity Checker. It ensures you only see problems identified in the Integrity Checker results that are pertinent to the technology/technologies you are building a model for:
+- In this model, there is an incorrect value in the Product Name Group Behavior field on the Customer Demand table. Its value should be Enumerate or Aggregate, but is set to AllTogether. This field is only used by the Neo (network Optimization) engine, and not by any of the other 5.
+- We are building a model that we want to use for both Neo and Triad (Greenfield) solves and therefore we have turned off the other 4 technologies in the Technology Filter (grey: turned off; colored: turned on).
+- When running the Integrity Checker on the Customer Demand table, we see the tags for Neo and Triad at the bottom of the status area.
+- In the results area, we see that 1 error has been identified in the Customer Demand table. Clicking here opens the Integrity Checker Errors table underneath the Customer Demand table.
+- In the Integrity Checker Errors table, we see that the error is only for Neo in the Relevant Technology field.
+To illustrate how the Technology Filter affects the Integrity Checker, we now turn off Neo in the Technology Filter, so that Triad is the only enabled technology:
+- Only the Triad technology is still enabled.
+- The Neo tag has been removed and only the Triad tag is left in the Integrity Checker status area.
+- No errors are reported, as the only one was a Neo-specific one, which is now not relevant to us anymore.
+- In the Customer Demand table itself, we do not see the Product Name Group Behavior field anymore, as only Triad specific fields are now shown.
 Comparison with other Cosmic Frog Data Validation Tools
 There are additional tools in Cosmic Frog which can help with finding problems in the model’s data and overall construction, the table below gives an overview of how these tools compare to each other to help users choose the most suitable one for their situation:
 Tips & Tricks
@@ -2763,6 +2778,18 @@ Finally, the following screenshot shows what it looks like when the Integrity Ch
 - The green checkmark icon as opposed to the red exclamation mark icon when errors have been found.
 - Total errors and tables with errors both are 0.
 - The text “No Validation Errors Found” in the lower part of the Integrity Checker.
+Integrity Checker and the Technology Filter
+It is helpful to use the Technology Filter in the top toolbar of Cosmic Frog when using the Integrity Checker. It ensures you only see problems identified in the Integrity Checker results that are pertinent to the technology/technologies you are building a model for:
+- In this model, there is an incorrect value in the Product Name Group Behavior field on the Customer Demand table. Its value should be Enumerate or Aggregate, but is set to AllTogether. This field is only used by the Neo (network Optimization) engine, and not by any of the other 5.
+- We are building a model that we want to use for both Neo and Triad (Greenfield) solves and therefore we have turned off the other 4 technologies in the Technology Filter (grey: turned off; colored: turned on).
+- When running the Integrity Checker on the Customer Demand table, we see the tags for Neo and Triad at the bottom of the status area.
+- In the results area, we see that 1 error has been identified in the Customer Demand table. Clicking here opens the Integrity Checker Errors table underneath the Customer Demand table.
+- In the Integrity Checker Errors table, we see that the error is only for Neo in the Relevant Technology field.
+To illustrate how the Technology Filter affects the Integrity Checker, we now turn off Neo in the Technology Filter, so that Triad is the only enabled technology:
+- Only the Triad technology is still enabled.
+- The Neo tag has been removed and only the Triad tag is left in the Integrity Checker status area.
+- No errors are reported, as the only one was a Neo-specific one, which is now not relevant to us anymore.
+- In the Customer Demand table itself, we do not see the Product Name Group Behavior field anymore, as only Triad specific fields are now shown.
 Comparison with other Cosmic Frog Data Validation Tools
 There are additional tools in Cosmic Frog which can help with finding problems in the model’s data and overall construction, the table below gives an overview of how these tools compare to each other to help users choose the most suitable one for their situation:
 Tips & Tricks
@@ -4857,7 +4884,7 @@ Helpful Resources
 In this quick start guide we will walk-through importing a CSV file into the Project Sandbox of a DataStar project. The steps involved are:
 - Creating a CSV Data Connection
 - Adding an Import Task that takes the data from the CSV file and imports it into the Project Sandbox through a Macro
-Our example CSV file is one that contains historical shipments from May 2024 through August 2025. There are 42,656 records in this Shipments.csv file, and if you want to follow along with the steps below you can download a zip-file containing it here (please note that the long character string at the beginning of the zip's file name is expected).
+Our example CSV file is one that contains historical shipments from May 2024 through August 2025. There are 42,656 records in this Shipments.csv file, and if you want to follow along with the steps below you can download a zip-file containing it as Shipments.zip (please note that the long character string at the beginning of the zip's file name is expected).
 Open the DataStar application on the Optilogic platform and click on the Create Data Connection button in the toolbar at the top:
 In the Create Data Connection form that comes up, enter the name for the data connection, optionally add a description, and select CSV Files from the Connection Type drop-down list:
 If your CSV file is not yet on the Optilogic platform, you can drag and drop it onto the “Drag and drop” area of the form to upload it to the /My Files/DataStar folder. If it is already on the Optilogic platform or after uploading it through the drag and drop option, you can select it in the list of CSV files. Once selected it becomes greyed out in the list to indicate it is the file being used; it is also pinned at the top of the list with darker background shade so users know without scrolling which file is selected. Note that you can filter this list by typing in the Search box to quickly find the desired file. Once the file is selected, users can optionally configure additional settings available on the right-hand side of the form, see the CSV File Data Connection help center article for details on these configuration options. Finally, clicking on the Add Connection button will create the CSV connection:
@@ -4995,7 +5022,7 @@ Helpful Resources
 **URL:** https://optilogic.com/resources/help-center/docs/datastar-quick-start-updating-data
 
 In this quick start guide we will walk through the steps of modifying data in a table in the Project Sandbox using Update tasks. These changes can either be made to all records in a table or a subset based on a filtering condition. Any PostgreSQL function can be used when configuring the update statements and conditions of Update tasks.
-This quick start guide builds upon a previous one where unique customers were created from historical shipments using a Leapfrog-generated Run SQL task. Please follow the steps in that quick start guide first if you want to follow along with the steps in this one. The starting point for this quick start is therefore a project named “Import Historical Shipments”, which contains a macro called Import Shipments. This macro has an Import task and a Run SQL task. The project has a Historical Shipments data connection of type = CSV, and the Project Sandbox contains 2 tables named rawshipments (42,656 records) and customers (1,333 records). Note that if you also followed one of the other quick start guides on exporting data to a Cosmic Frog model (see here), your project will also contain an Export task, and a Cosmic Frog data connection; you can still follow along with this quick start guide too.
+This quick start guide builds upon a previous one where unique customers were created from historical shipments using a Leapfrog-generated Run SQL task. Please follow the steps in that quick start guide first if you want to follow along with the steps in this one. The starting point for this quick start is therefore a project named “Import Historical Shipments”, which contains a macro called Import Shipments. This macro has an Import task and a Run SQL task. The project has a Historical Shipments data connection of type = CSV, and the Project Sandbox contains 2 tables named rawshipments (42,656 records) and customers (1,333 records). Note that if you also followed one of the other quick start guides on exporting data to a Cosmic Frog model (see DataStar Quick Start: Export Data to a Cosmic Frog Model), your project will also contain an Export task, and a Cosmic Frog data connection; you can still follow along with this quick start guide too.
 The steps we will walk through in this quick start guide are:
 - Adding an Update task
 - Configuring the Update Statement in an Update Task – this is where we indicate what modifications we want to make to the data.
@@ -11629,8 +11656,8 @@ greenfield.job
 Now we will go through the greenfield.job file that contains the Python script to be run on the Optilogic platform in detail.
 This first piece of code takes care of importing several python libraries and modules (optilogic, pandas, time; lines 1, 2, and 5). There is another library, cosmicfrog, that is imported through the requirements.txt file that has been discussed before in the section titled “Python Job File and requirements.txt”. Modules from these libraries are imported here as well (FrogModel from cosmicfrog on line 3 and pioneer.API from optilogic on line 4). Now the functionality of these libraries and their modules can be used throughout the code of the script that follows. The optilogic and cosmicfrog libraries are developed by Optilogic and contain specific functionality to work with Cosmic Frog models (e.g. the functions discussed in the section titled “Working with Python Locally” above and on the Optilogic platform.
 For reference:
-- Pandas is an open source Python library providing high-performance, easy-to-use data structures and data analysis tools for Python. Pandas documentation can be found here; however, users do not need to review this to follow along with this script.
-- Time is a Python module providing various time-related functions; its documentation can be found here. Again, users do not need to review this documentation to be able to follow along with this script.
+- Pandas is an open source Python library providing high-performance, easy-to-use data structures and data analysis tools for Python. Pandas documentation can be found on the pandas.pydata.org site; however, users do not need to review this to follow along with this script.
+- Time is a Python module providing various time-related functions; its documentation can be found on docs.python.org. Again, users do not need to review this documentation to be able to follow along with this script.
 This first piece of code can be left as is in the script files (.job files locally, .py files on the Optilogic platform) for most Cosmic Frog for Excel Applications. More advanced users may import different libraries and modules to use functionality beyond what the standard Python functionality plus the optilogic, cosmicfrog, pandas, and time libraries & modules together offer.
 Next, a check_job_status function is defined that will keep checking a job until it is completed. This will be used when running a job to know if the job is done and ready to move onto the next step, which will often be downloading the results of the run. This piece of code can be kept as is for other Cosmic Frog for Excel Applications.
 The following screenshot shows the next snippet of code that defines a function called wait_for_jobs_to_complete. It uses the check_job_status to periodically check if the job is done, and once done, moves onto the next piece of code. Again, this can be kept as is for other Apps.
@@ -11700,7 +11727,7 @@ The Greenfield App (version 3) that is part of the Building a Cosmic Frog for Ex
 - Reading output data back into a worksheet within the App Excel workbook.
 - Visualizing outputs on maps: using Excel 3D Maps, an Arc GIS Excel add-in, or the Python library folium.
 Prevent Locking of Excel & Ability to Cancel an App Run
-A newer version of the Greenfield App (version 6) can be found here in the Resource Library. This App has all the functionality version 3 has, plus: 1) it has an updated look with some worksheets renamed and some items moved around, 2) has the option to cancel a Run after it has been kicked off and has not completed yet, 3) it prevents locking up of Excel while the App is running, 4) reads a few CSV output files back into worksheets in the same workbook, and 5) uses a Python library called folium to create Maps that a user can open from the Excel workbook, which will then open the map in the user’s default browser. Please download this newer Greenfield App if you want to follow along with the screenshots in this section. First, we will cover how a user can prevent locking of Excel during a run and how to add a cancel button which can stop a run that has not yet completed.
+A newer version of the Greenfield App (version 6) can be found under Cosmic Frog for Excel – Greenfield in the Resource Library. This App has all the functionality version 3 has, plus: 1) it has an updated look with some worksheets renamed and some items moved around, 2) has the option to cancel a Run after it has been kicked off and has not completed yet, 3) it prevents locking up of Excel while the App is running, 4) reads a few CSV output files back into worksheets in the same workbook, and 5) uses a Python library called folium to create Maps that a user can open from the Excel workbook, which will then open the map in the user’s default browser. Please download this newer Greenfield App if you want to follow along with the screenshots in this section. First, we will cover how a user can prevent locking of Excel during a run and how to add a cancel button which can stop a run that has not yet completed.
 The screenshots call out what is different as compared to version 3 of the App discussed above. VBA code that is the same is not covered here. The first screenshot is of the beginning of the RunGreenfield_Click Macro that runs when the user hits the Run Greenfield button in the App:
 - These lines of code are added to disable the Run Greenfield button once it has been clicked on once to prevent a user from kicking off multiple runs at the same time. DoEvents on the second line here ensures that other applications (including other Excel workbooks) are also prioritized when user interacts with them, so that the App run does not take up all the machine’s resources.
 - In this piece of code, if the App run ends here with a message to the user that they need to select a value for a certain setting before the Greenfield App can be run, then the Run Greenfield button is made active (enabled) again, so user can click on it again once they have fixed the input issue. DoEvents is again used here to make sure the resources of the local machine are also available for other applications. This pattern of adding these 2 lines of code is repeated in all other cases in the code where the App can end with a message to the user about fixing something in the inputs/App Key. Users are encouraged to adopt this strategy in their own Apps too.
@@ -11721,7 +11748,7 @@ We will discuss a few possible options on how to visualize your supply chain and
 This table summarizes 3 of the mapping options: their pros, cons, and example use cases:
 3D Maps in Excel
 There is standard functionality in Excel to create 3D Maps. You can find this on the Insert tab, in the Tours groups (next to Charts):
-Documentation on how to get started with 3D Maps in Excel can be found here. Should your 3D Maps icon be greyed out in your Excel workbook, then this thread on the Microsoft Community forum may help troubleshoot this.
+Documentation on how to get started with 3D Maps in Excel can be found on Microsoft Support. Should your 3D Maps icon be greyed out in your Excel workbook, then this thread on the Microsoft Community forum may help troubleshoot this.
 How to create an Excel 3D Map in a nutshell:
 - Open a workbook that contains location data.
 - Click on Insert > 3D Map > Open 3D Maps.
@@ -12184,8 +12211,8 @@ greenfield.job
 Now we will go through the greenfield.job file that contains the Python script to be run on the Optilogic platform in detail.
 This first piece of code takes care of importing several python libraries and modules (optilogic, pandas, time; lines 1, 2, and 5). There is another library, cosmicfrog, that is imported through the requirements.txt file that has been discussed before in the section titled “Python Job File and requirements.txt”. Modules from these libraries are imported here as well (FrogModel from cosmicfrog on line 3 and pioneer.API from optilogic on line 4). Now the functionality of these libraries and their modules can be used throughout the code of the script that follows. The optilogic and cosmicfrog libraries are developed by Optilogic and contain specific functionality to work with Cosmic Frog models (e.g. the functions discussed in the section titled “Working with Python Locally” above and on the Optilogic platform.
 For reference:
-- Pandas is an open source Python library providing high-performance, easy-to-use data structures and data analysis tools for Python. Pandas documentation can be found here; however, users do not need to review this to follow along with this script.
-- Time is a Python module providing various time-related functions; its documentation can be found here. Again, users do not need to review this documentation to be able to follow along with this script.
+- Pandas is an open source Python library providing high-performance, easy-to-use data structures and data analysis tools for Python. Pandas documentation can be found on the pandas.pydata.org site; however, users do not need to review this to follow along with this script.
+- Time is a Python module providing various time-related functions; its documentation can be found on docs.python.org. Again, users do not need to review this documentation to be able to follow along with this script.
 This first piece of code can be left as is in the script files (.job files locally, .py files on the Optilogic platform) for most Cosmic Frog for Excel Applications. More advanced users may import different libraries and modules to use functionality beyond what the standard Python functionality plus the optilogic, cosmicfrog, pandas, and time libraries & modules together offer.
 Next, a check_job_status function is defined that will keep checking a job until it is completed. This will be used when running a job to know if the job is done and ready to move onto the next step, which will often be downloading the results of the run. This piece of code can be kept as is for other Cosmic Frog for Excel Applications.
 The following screenshot shows the next snippet of code that defines a function called wait_for_jobs_to_complete. It uses the check_job_status to periodically check if the job is done, and once done, moves onto the next piece of code. Again, this can be kept as is for other Apps.
@@ -12255,7 +12282,7 @@ The Greenfield App (version 3) that is part of the Building a Cosmic Frog for Ex
 - Reading output data back into a worksheet within the App Excel workbook.
 - Visualizing outputs on maps: using Excel 3D Maps, an Arc GIS Excel add-in, or the Python library folium.
 Prevent Locking of Excel & Ability to Cancel an App Run
-A newer version of the Greenfield App (version 6) can be found here in the Resource Library. This App has all the functionality version 3 has, plus: 1) it has an updated look with some worksheets renamed and some items moved around, 2) has the option to cancel a Run after it has been kicked off and has not completed yet, 3) it prevents locking up of Excel while the App is running, 4) reads a few CSV output files back into worksheets in the same workbook, and 5) uses a Python library called folium to create Maps that a user can open from the Excel workbook, which will then open the map in the user’s default browser. Please download this newer Greenfield App if you want to follow along with the screenshots in this section. First, we will cover how a user can prevent locking of Excel during a run and how to add a cancel button which can stop a run that has not yet completed.
+A newer version of the Greenfield App (version 6) can be found under Cosmic Frog for Excel – Greenfield in the Resource Library. This App has all the functionality version 3 has, plus: 1) it has an updated look with some worksheets renamed and some items moved around, 2) has the option to cancel a Run after it has been kicked off and has not completed yet, 3) it prevents locking up of Excel while the App is running, 4) reads a few CSV output files back into worksheets in the same workbook, and 5) uses a Python library called folium to create Maps that a user can open from the Excel workbook, which will then open the map in the user’s default browser. Please download this newer Greenfield App if you want to follow along with the screenshots in this section. First, we will cover how a user can prevent locking of Excel during a run and how to add a cancel button which can stop a run that has not yet completed.
 The screenshots call out what is different as compared to version 3 of the App discussed above. VBA code that is the same is not covered here. The first screenshot is of the beginning of the RunGreenfield_Click Macro that runs when the user hits the Run Greenfield button in the App:
 - These lines of code are added to disable the Run Greenfield button once it has been clicked on once to prevent a user from kicking off multiple runs at the same time. DoEvents on the second line here ensures that other applications (including other Excel workbooks) are also prioritized when user interacts with them, so that the App run does not take up all the machine’s resources.
 - In this piece of code, if the App run ends here with a message to the user that they need to select a value for a certain setting before the Greenfield App can be run, then the Run Greenfield button is made active (enabled) again, so user can click on it again once they have fixed the input issue. DoEvents is again used here to make sure the resources of the local machine are also available for other applications. This pattern of adding these 2 lines of code is repeated in all other cases in the code where the App can end with a message to the user about fixing something in the inputs/App Key. Users are encouraged to adopt this strategy in their own Apps too.
@@ -12276,7 +12303,7 @@ We will discuss a few possible options on how to visualize your supply chain and
 This table summarizes 3 of the mapping options: their pros, cons, and example use cases:
 3D Maps in Excel
 There is standard functionality in Excel to create 3D Maps. You can find this on the Insert tab, in the Tours groups (next to Charts):
-Documentation on how to get started with 3D Maps in Excel can be found here. Should your 3D Maps icon be greyed out in your Excel workbook, then this thread on the Microsoft Community forum may help troubleshoot this.
+Documentation on how to get started with 3D Maps in Excel can be found on Microsoft Support. Should your 3D Maps icon be greyed out in your Excel workbook, then this thread on the Microsoft Community forum may help troubleshoot this.
 How to create an Excel 3D Map in a nutshell:
 - Open a workbook that contains location data.
 - Click on Insert > 3D Map > Open 3D Maps.
@@ -16670,7 +16697,7 @@ The example prompts when using the Anura Help LLM are shown here:
 When first starting to use Leapfrog, users will also see the Privacy and Data Security statement, which reads as follows:
 “Leapfrog AI Training: Optilogic does not use your model data to train Leapfrog. We do collect and store conversational data so it can be accessed again by the user, as well as to understand usage patterns and areas of strength/weakness for the LLM. Included in this data: natural language input prompts, text and SQL responses, as well as feedback from users. This information is maintained by Optilogic, not shared with third parties, and all of the conversation data is subject to the data security and privacy terms of the Optilogic platform.”
 This message will stay visible within Leapfrog whenever it is being used, unless user clicks on the grey cross button on the right to close the message. Once closed, the message will not be shown again while using Leapfrog.
-Conversation history is stored on the platform at the user level - not in the model database - so it does not get shared when a model is shared. Note that if you are working in a Team rather than in your My Account (see documentation on Teams on the Optilogic platform here), the Leapfrog conversations you are creating will be available to the other team members when they are working with the same model.
+Conversation history is stored on the platform at the user level - not in the model database - so it does not get shared when a model is shared. Note that if you are working in a Team rather than in your My Account (see documentation on Teams on the Optilogic platform in Getting Started with Optilogic Teams), the Leapfrog conversations you are creating will be available to the other team members when they are working with the same model.
 Leapfrog’s Large Language Models
 As mentioned in the previous section, Leapfrog currently makes use of 2 large language models (LLMs): Text2SQL and Anura Help (also referred to as Anura Aficionado or A2). They will be explained in some more detail here. There is also an appendix to this documentation where for a few example personas Leapfrog questions and responses are listed, which showcases how some users may predominantly use one model, while others may switch back and forth between them. Of course, when unsure, users can try a specific prompt using both LLMs to see which provides the most helpful response.
 Please note that in future users will not need to indicate which LLM they want to run a prompt against as Leapfrog will recognize which one will be most suitable to use based on the prompt.
@@ -16924,7 +16951,7 @@ The engines available in Cosmic Frog are:
 - Triad – Greenfield
 - Hopper – Transportation Optimization
 - Dendro – Inventory Optimization
-The resource sizes available are as follows, from smallest to largest: Mini, 4XS, 3XS, 2XS, XS, S, M, L, XL, 2XL, 3XL, 4XL, Overkill. Guidance on choosing a resource size can be found here.
+The resource sizes available are as follows, from smallest to largest: Mini, 4XS, 3XS, 2XS, XS, S, M, L, XL, 2XL, 3XL, 4XL, Overkill. Guidance on choosing a resource size can be found in the Resource Size Selection Guidance article.
 Example prompts:
 - Run my model.
 - Please note that this will run all scenarios present in the model.
@@ -16996,7 +17023,7 @@ The following 3 screenshots show: 1) a list of languages Leapfrog supports, 2) a
 Tips & Tricks
 To get the most out of Leapfrog, please take note of these tips & tricks:
 - Each Conversation thread is related to the active Cosmic Frog model. So, if you ask Leapfrog to “show me [this]” it will only pull that information from your active model.
-- Conversation history is stored on the platform at the user level - not in the model database - so it does not get shared when a model is shared. Note that if you are working in a Team rather than in your My Account (see documentation on Teams on the Optilogic platform here), the Leapfrog conversations you are creating will be available to the other team members when they are working with the same model.
+- Conversation history is stored on the platform at the user level - not in the model database - so it does not get shared when a model is shared. Note that if you are working in a Team rather than in your My Account (see documentation on Teams on the Optilogic platform in Getting Started with Optilogic Teams), the Leapfrog conversations you are creating will be available to the other team members when they are working with the same model.
 - Asking Leapfrog a question does not change your model: the response is not executed unless user decides to go ahead with it by clicking on an additional button (e.g. Run SQL, Create Scenario, etc.).
 - Optilogic is confident Leapfrog will help many users use Cosmic Frog more efficiently and we are very proud of it. It is not perfect, however. Therefore, users are encouraged to review Leapfrog’s responses carefully before making changes to model data.
 - Leapfrog (and LLMs generally) are non-deterministic. This means that you can expect to see slight variations in responses - in particular with text responses - for the exact same input prompt.
@@ -17169,7 +17196,7 @@ The example prompts when using the Anura Help LLM are shown here:
 When first starting to use Leapfrog, users will also see the Privacy and Data Security statement, which reads as follows:
 “Leapfrog AI Training: Optilogic does not use your model data to train Leapfrog. We do collect and store conversational data so it can be accessed again by the user, as well as to understand usage patterns and areas of strength/weakness for the LLM. Included in this data: natural language input prompts, text and SQL responses, as well as feedback from users. This information is maintained by Optilogic, not shared with third parties, and all of the conversation data is subject to the data security and privacy terms of the Optilogic platform.”
 This message will stay visible within Leapfrog whenever it is being used, unless user clicks on the grey cross button on the right to close the message. Once closed, the message will not be shown again while using Leapfrog.
-Conversation history is stored on the platform at the user level - not in the model database - so it does not get shared when a model is shared. Note that if you are working in a Team rather than in your My Account (see documentation on Teams on the Optilogic platform here), the Leapfrog conversations you are creating will be available to the other team members when they are working with the same model.
+Conversation history is stored on the platform at the user level - not in the model database - so it does not get shared when a model is shared. Note that if you are working in a Team rather than in your My Account (see documentation on Teams on the Optilogic platform in Getting Started with Optilogic Teams), the Leapfrog conversations you are creating will be available to the other team members when they are working with the same model.
 Leapfrog’s Large Language Models
 As mentioned in the previous section, Leapfrog currently makes use of 2 large language models (LLMs): Text2SQL and Anura Help (also referred to as Anura Aficionado or A2). They will be explained in some more detail here. There is also an appendix to this documentation where for a few example personas Leapfrog questions and responses are listed, which showcases how some users may predominantly use one model, while others may switch back and forth between them. Of course, when unsure, users can try a specific prompt using both LLMs to see which provides the most helpful response.
 Please note that in future users will not need to indicate which LLM they want to run a prompt against as Leapfrog will recognize which one will be most suitable to use based on the prompt.
@@ -17423,7 +17450,7 @@ The engines available in Cosmic Frog are:
 - Triad – Greenfield
 - Hopper – Transportation Optimization
 - Dendro – Inventory Optimization
-The resource sizes available are as follows, from smallest to largest: Mini, 4XS, 3XS, 2XS, XS, S, M, L, XL, 2XL, 3XL, 4XL, Overkill. Guidance on choosing a resource size can be found here.
+The resource sizes available are as follows, from smallest to largest: Mini, 4XS, 3XS, 2XS, XS, S, M, L, XL, 2XL, 3XL, 4XL, Overkill. Guidance on choosing a resource size can be found in the Resource Size Selection Guidance article.
 Example prompts:
 - Run my model.
 - Please note that this will run all scenarios present in the model.
@@ -17495,7 +17522,7 @@ The following 3 screenshots show: 1) a list of languages Leapfrog supports, 2) a
 Tips & Tricks
 To get the most out of Leapfrog, please take note of these tips & tricks:
 - Each Conversation thread is related to the active Cosmic Frog model. So, if you ask Leapfrog to “show me [this]” it will only pull that information from your active model.
-- Conversation history is stored on the platform at the user level - not in the model database - so it does not get shared when a model is shared. Note that if you are working in a Team rather than in your My Account (see documentation on Teams on the Optilogic platform here), the Leapfrog conversations you are creating will be available to the other team members when they are working with the same model.
+- Conversation history is stored on the platform at the user level - not in the model database - so it does not get shared when a model is shared. Note that if you are working in a Team rather than in your My Account (see documentation on Teams on the Optilogic platform in Getting Started with Optilogic Teams), the Leapfrog conversations you are creating will be available to the other team members when they are working with the same model.
 - Asking Leapfrog a question does not change your model: the response is not executed unless user decides to go ahead with it by clicking on an additional button (e.g. Run SQL, Create Scenario, etc.).
 - Optilogic is confident Leapfrog will help many users use Cosmic Frog more efficiently and we are very proud of it. It is not perfect, however. Therefore, users are encouraged to review Leapfrog’s responses carefully before making changes to model data.
 - Leapfrog (and LLMs generally) are non-deterministic. This means that you can expect to see slight variations in responses - in particular with text responses - for the exact same input prompt.
@@ -18658,7 +18685,7 @@ Happy scenario modeling! As always, please contact our Support team on support@o
 
 
 ---
-## Getting Started with the Optilogic MCP Connector in Claude | Optilogic
+## Getting Started with the Optilogic MCP Connector in Claude | Optilogic
 **URL:** https://optilogic.com/resources/help-center/docs/getting-started-with-the-ada-claude-connector
 
 This documentation details how to connect and disconnect the Optilogic MCP connector using Claude. To learn more about the Optilogic MCP Connector, please see The Optilogic MCP Connector Help Center article. It includes an explanation of what the connector is, how it can be used, example prompts, best practices, data handling and security details, and troubleshooting pointers.
@@ -19574,7 +19601,7 @@ As always, please feel free to let us know of any questions or feedback by conta
 
 
 ---
-## Getting Started with the Optilogic MCP Connector in ChatGPT | Optilogic
+## Getting Started with the Optilogic MCP Connector in ChatGPT | Optilogic
 **URL:** https://optilogic.com/resources/help-center/docs/getting-started-with-the-optilogic-mcp-connector-in-chatgpt
 
 This documentation details how to connect and disconnect the Optilogic MCP connector using ChatGPT. To learn more about the Optilogic MCP Connector, please see The Optilogic MCP Connector Help Center article. It includes an explanation of what the connector is, how it can be used, example prompts, best practices, data handling and security details, and troubleshooting pointers.
@@ -19627,7 +19654,8 @@ The steps to take when connecting to the Optilogic MCP Connector in Copilot are 
 - The administrator shares the link to the new agent with company employees who wish to connect to the Optilogic MCP Connector.
 - Individuals connect to the agent using the link from their IT administrator.
 These steps are covered in detail in the next sections.
-The following steps to create an MCP agent need to be completed by an IT administrator.
+Please note that both administrators and individual users will need to re-authenticate every 7 days with their Optilogic credentials to keep using the connector.
+The following steps to create an MCP agent need to be completed by an IT administrator. Note that the administrator will need to have their own (free) Optilogic account to authenticate as part of step 2. This account can be created here. Detailed instructions for account creation can be found in the How to Create an Optilogic Account documentation.
 Navigate to Copilot Studio (https://copilotstudio.microsoft.com/), and Open the Agents page. Then, choose New Agent:
 Provide a name for your agent, for example, Optilogic MCP.
 Choose a model to leverage from the drop-down list. As of August 2026, GPT 5.6 Reasoning works well; other models may work fine too. Once you have chosen your model, open the Tools menu by clicking on the plus button to the right:
@@ -19637,7 +19665,8 @@ In the Add MCP server form that comes up, enter the following:
 - Server description: Optilogic MCP Connector
 - Server URL: https://mcp.optilogic.app/mcp‍
 - Authentication: OAuth 2.0
-Once added, provide some basic instructions for the agent such as “You are an agent designed to assist with Ada in the Optilogic platform.”.
+Once everything is filled out and submitted, you will be redirected and asked to authenticate with your Optilogic account credentials.
+Next, provide some basic instructions for the agent such as “You are an agent designed to assist with Ada in the Optilogic platform.”.
 Save and publish the agent. The Save button is just left of the publish button; next, click on Publish. Upon publishing a window will pop up with final settings. Be sure to check the box to make the agent available in Microsoft 365 Copilot:
 Still on the same form, click on the Availability options button, scroll to the bottom of the menu, and click on the Share Agent button to choose which users can access the agent. Alternatively, you can select the Share Agent button and enable end-user access for all users in the organization:
 Finally, you will need to associate a Microsoft Power Platform billing profile to agents created in Copilot Studio for the agent to function. Copilot agents require credits separate from end-user Copilot licensing. To explore current offerings from Microsoft and manage billing profiles, please see this webpage.
@@ -20143,12 +20172,12 @@ Should you have created a custom utility that you feel a lot of other users can 
 Appendix - Utilities & Descriptions
 Utility names and descriptions by category:
 - Transportation Category:
-- Distance Lookup: populate distance records in the TransitMatrix table. Help Center article here.
-- SMC3 RateWare: creates an smc3_input table in your model for all facility to customer flows. This data will be passed to the SMC3 RateWare engine. Costed results will be returned to the smc3_output table. You are able to use Lookups to reference this data. Help Center article here.
+- Distance Lookup: populate distance records in the TransitMatrix table. Help Center article on the Distance Lookup utility.
+- SMC3 RateWare: creates an smc3_input table in your model for all facility to customer flows. This data will be passed to the SMC3 RateWare engine. Costed results will be returned to the smc3_output table. You are able to use Lookups to reference this data. Help Center article on SMC3 RateWare XL in Cosmic Frog.
 - Tariff Category:
-- 1 Generate Tariff Paths: references the Customers, Facilities and Suppliers tables in the model to generate records in the Tariffs table for all Origin, Destination and Product Paths. You are able to define whether Name, Region or Country is used as the Origin/Destination for the Path from the respective Customers, Facilies and Suppliers tables. Help Center article here.
-- Tariff2 HS Code Classification: classifies Products with HS Codes. You must add as much detail as possible to the Product Master Data you want to reference. Help Center article here.
-- Tariff3 Lookup Duty Rates: looks up Duty Rates using HS Codes for Origins and Destinations. Help Center article here.
+- 1 Generate Tariff Paths: references the Customers, Facilities and Suppliers tables in the model to generate records in the Tariffs table for all Origin, Destination and Product Paths. You are able to define whether Name, Region or Country is used as the Origin/Destination for the Path from the respective Customers, Facilies and Suppliers tables. Help Center article on generating the Tariffs table.
+- Tariff2 HS Code Classification: classifies Products with HS Codes. You must add as much detail as possible to the Product Master Data you want to reference. Help Center article on HS Code classification.
+- Tariff3 Lookup Duty Rates: looks up Duty Rates using HS Codes for Origins and Destinations. Help Center article on looking up duty rates.
 - Copy to a Model Category:
 - Copy map to a model: copy maps from this model to a different model. You are able to copy all maps or select a specific map to copy.
 - Copy dashboard to a model: copy dashboards from this model to a different model. You are able to copy all dashboards or select a specific dashboard to copy.
@@ -20320,12 +20349,12 @@ Should you have created a custom utility that you feel a lot of other users can 
 Appendix - Utilities & Descriptions
 Utility names and descriptions by category:
 - Transportation Category:
-- Distance Lookup: populate distance records in the TransitMatrix table. Help Center article here.
-- SMC3 RateWare: creates an smc3_input table in your model for all facility to customer flows. This data will be passed to the SMC3 RateWare engine. Costed results will be returned to the smc3_output table. You are able to use Lookups to reference this data. Help Center article here.
+- Distance Lookup: populate distance records in the TransitMatrix table. Help Center article on the Distance Lookup utility.
+- SMC3 RateWare: creates an smc3_input table in your model for all facility to customer flows. This data will be passed to the SMC3 RateWare engine. Costed results will be returned to the smc3_output table. You are able to use Lookups to reference this data. Help Center article on SMC3 RateWare XL in Cosmic Frog.
 - Tariff Category:
-- 1 Generate Tariff Paths: references the Customers, Facilities and Suppliers tables in the model to generate records in the Tariffs table for all Origin, Destination and Product Paths. You are able to define whether Name, Region or Country is used as the Origin/Destination for the Path from the respective Customers, Facilies and Suppliers tables. Help Center article here.
-- Tariff2 HS Code Classification: classifies Products with HS Codes. You must add as much detail as possible to the Product Master Data you want to reference. Help Center article here.
-- Tariff3 Lookup Duty Rates: looks up Duty Rates using HS Codes for Origins and Destinations. Help Center article here.
+- 1 Generate Tariff Paths: references the Customers, Facilities and Suppliers tables in the model to generate records in the Tariffs table for all Origin, Destination and Product Paths. You are able to define whether Name, Region or Country is used as the Origin/Destination for the Path from the respective Customers, Facilies and Suppliers tables. Help Center article on generating the Tariffs table.
+- Tariff2 HS Code Classification: classifies Products with HS Codes. You must add as much detail as possible to the Product Master Data you want to reference. Help Center article on HS Code classification.
+- Tariff3 Lookup Duty Rates: looks up Duty Rates using HS Codes for Origins and Destinations. Help Center article on looking up duty rates.
 - Copy to a Model Category:
 - Copy map to a model: copy maps from this model to a different model. You are able to copy all maps or select a specific map to copy.
 - Copy dashboard to a model: copy dashboards from this model to a different model. You are able to copy all dashboards or select a specific dashboard to copy.
@@ -20677,8 +20706,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 There are four main methods for adding data to Atlas:
 1. Drag/Drop
 2. Upload tool
@@ -21632,8 +21663,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Watch the video for an introduction to the features and functions of the Optilogic Intelligent Greenfield (Triad) engine.
 
 
@@ -21735,8 +21768,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -24310,8 +24345,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Before you get started in Cosmic Frog watch this short video to learn how to navigate the software.
 
 
@@ -24333,8 +24370,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -24355,8 +24394,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 To help familiarize you with our product we have created the following video.
 
 
@@ -25200,8 +25241,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Thank you for using the most powerful supply chain design software in the galaxy (I mean, as far as we know).
 To see the highlights of the software please watch the following video.
 
@@ -26089,8 +26132,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Running a model is simple and easy. Just click the run button and watch your Python model execute. Watch the video to learn more.
 To leverage the power of hyperscaling, click the “Run as Job” button.
 
@@ -26677,10 +26722,10 @@ Instead of going into the applications themselves to build and run supply chain 
 - DataStar – connecting to data sources, building macros from tasks chained together and running these macros.
 In this documentation we cover the basics of getting yourself set up so you can take advantage of these Python scripting libraries, both on a local computer and on the Optilogic platform leveraging the Lightning Editor application. More specific details for the cosmicfrog and datastar libraries, including examples and end-to-end scripts, are detailed in the following Help Center articles and library specifications:
 - Using the Cosmic Frog Python Library Help Center article, which includes a great, succinct video overview with examples of using the cosmicfrog Python library.
-- Documentation in PDF format of all cosmicfrog library functionality can be downloaded here (please note that the long character string at the beginning of the filename is expected).
+- Documentation in PDF format of all cosmicfrog library functionality can be downloaded as the cosmicfrog library PDF (please note that the long character string at the beginning of the filename is expected).
 - DataStar:
 - Using the DataStar Python Library Help Center article, which covers the main features of the datastar Python library using multiple examples.
-- Documentation in PDF format of all datastar library functionality can be downloaded here (please note that the long character string at the beginning of the filename is expected).
+- Documentation in PDF format of all datastar library functionality can be downloaded as the datastar library PDF (please note that the long character string at the beginning of the filename is expected).
 Working with Python Locally
 Working locally with Python scripts has the advantage that you can make use of code completion features which may include text auto-completion, showing what arguments functions need, catching incorrect syntax/names, etc. An example set up to achieve this is for example one where Python, Visual Studio Code, and an IntelliSense extension package for Python for Visual Studio Code are installed locally:
 - Visual Studio Code can be downloaded and installed from the “Download for Windows Stable Build” button on the https://code.visualstudio.com/ website or from the Microsoft store
@@ -26754,10 +26799,10 @@ Instead of going into the applications themselves to build and run supply chain 
 - DataStar – connecting to data sources, building macros from tasks chained together and running these macros.
 In this documentation we cover the basics of getting yourself set up so you can take advantage of these Python scripting libraries, both on a local computer and on the Optilogic platform leveraging the Lightning Editor application. More specific details for the cosmicfrog and datastar libraries, including examples and end-to-end scripts, are detailed in the following Help Center articles and library specifications:
 - Using the Cosmic Frog Python Library Help Center article, which includes a great, succinct video overview with examples of using the cosmicfrog Python library.
-- Documentation in PDF format of all cosmicfrog library functionality can be downloaded here (please note that the long character string at the beginning of the filename is expected).
+- Documentation in PDF format of all cosmicfrog library functionality can be downloaded as the cosmicfrog library PDF (please note that the long character string at the beginning of the filename is expected).
 - DataStar:
 - Using the DataStar Python Library Help Center article, which covers the main features of the datastar Python library using multiple examples.
-- Documentation in PDF format of all datastar library functionality can be downloaded here (please note that the long character string at the beginning of the filename is expected).
+- Documentation in PDF format of all datastar library functionality can be downloaded as the datastar library PDF (please note that the long character string at the beginning of the filename is expected).
 Working with Python Locally
 Working locally with Python scripts has the advantage that you can make use of code completion features which may include text auto-completion, showing what arguments functions need, catching incorrect syntax/names, etc. An example set up to achieve this is for example one where Python, Visual Studio Code, and an IntelliSense extension package for Python for Visual Studio Code are installed locally:
 - Visual Studio Code can be downloaded and installed from the “Download for Windows Stable Build” button on the https://code.visualstudio.com/ website or from the Microsoft store
@@ -27458,7 +27503,6 @@ The Big Idea
 Ada knows your models and is the supply chain modeling expert; the AI Agent knows everything else. Use Ada for model truth, and the agent to complement and shape that truth into analysis, documents, and decisions.
 Quick Start
 - Add the Optilogic connector to the AI Agent you are using and authenticate with your Optilogic account. When prompted for the MCP Connector URL, enter: https://mcp.optilogic.app/mcp. Direct links to set up a (custom) connector for the AI Agents that currently support the Optilogic MCP Connector are:
-- Copilot: receive link from your IT Administrator, see detailed instructions here
 - In a chat with your AI Agent, ask it to list the databases in your Optilogic account to confirm the connection.
 - Tell the agent which database(s) (Cosmic Frog models, DataStar projects, or other Postgres databases) you want to work with, by name. If you are unsure, just state your question and the agent can help you identify which database(s) will help answer.
 - Ask your question or describe your task in plain language. The agent will start an Ada session, attach the right database(s), and relay your prompt.
@@ -27482,8 +27526,6 @@ What the Optilogic MCP Connector Can and Cannot Do
 Prior to Setting Up
 Before you set up and start working with the Optilogic MCP connector, please take note of following:
 - To use the connector, you need to have an Optilogic user account and a user account on the AI Agent you want to use the connector in.
-- You can create an Optilogic account on the Create a Free Account page (step-by-step instructions are here)
-- The AI Agents are third-party services governed by your terms with the AI Agent’s company.
 The following tools are available to the connector:
 Agent Lifecycle
 Past Conversations
@@ -27607,7 +27649,6 @@ The Big Idea
 Ada knows your models and is the supply chain modeling expert; the AI Agent knows everything else. Use Ada for model truth, and the agent to complement and shape that truth into analysis, documents, and decisions.
 Quick Start
 - Add the Optilogic connector to the AI Agent you are using and authenticate with your Optilogic account. When prompted for the MCP Connector URL, enter: https://mcp.optilogic.app/mcp. Direct links to set up a (custom) connector for the AI Agents that currently support the Optilogic MCP Connector are:
-- Copilot: receive link from your IT Administrator, see detailed instructions here
 - In a chat with your AI Agent, ask it to list the databases in your Optilogic account to confirm the connection.
 - Tell the agent which database(s) (Cosmic Frog models, DataStar projects, or other Postgres databases) you want to work with, by name. If you are unsure, just state your question and the agent can help you identify which database(s) will help answer.
 - Ask your question or describe your task in plain language. The agent will start an Ada session, attach the right database(s), and relay your prompt.
@@ -27631,8 +27672,6 @@ What the Optilogic MCP Connector Can and Cannot Do
 Prior to Setting Up
 Before you set up and start working with the Optilogic MCP connector, please take note of following:
 - To use the connector, you need to have an Optilogic user account and a user account on the AI Agent you want to use the connector in.
-- You can create an Optilogic account on the Create a Free Account page (step-by-step instructions are here)
-- The AI Agents are third-party services governed by your terms with the AI Agent’s company.
 The following tools are available to the connector:
 Agent Lifecycle
 Past Conversations
@@ -28148,7 +28187,7 @@ Severity 0 records are for informational purposes only and are generated when re
 
 
 ---
-## Update connection string information for third-party tools (Alteryx, Tableau, PowerBI…) | Optilogic
+## Update Connection Strings for Third-Party Tools | Optilogic
 **URL:** https://optilogic.com/resources/help-center/docs/update-connection-string-information-for-third-party-tools-alteryx-tableau-powerbi
 
 ‘Connection Info’ is required when connecting 3rd party tools such as Alteryx, Tableau, PowerBI, etc. to Cosmic Frog.
@@ -28641,8 +28680,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Please feel free to download the Cosmic Frog Python Library PDF file. Please note that this library requires Python 3.11.
 You can also reference the video shown below that covers an overview on scripting within Cosmic Frog.
 
@@ -28654,7 +28695,7 @@ You can also reference the video shown below that covers an overview on scriptin
 DataStar users can take advantage of the datastar Python library, which gives users access to DataStar projects, macros, tasks, and connections through Python scripts. This way users can build, access, and run their DataStar workflows programmatically. The library can be used in a user’s own Python environment (local or on the Optilogic platform), and it can also be used in Run Python tasks in a DataStar macro.
 In this documentation we will cover how to use the library through multiple examples. At the end, we will step through an end-to-end script that creates a new project, adds a macro to the project, and creates multiple tasks that are added to the macro. The script then runs the macro while giving regular updates on its progress.
 Before diving into the details of this article, it is recommended to read this “Setup: Python Scripts for Cosmic Frog and DataStar” article first; it explains what users need to do in terms of setup before they can run Python scripts using the datastar library. To learn more about the DataStar application itself, please see these articles on Optilogic’s Help Center.
-Succinct documentation in PDF format of all datastar library functionality can be downloaded here (please note that the long character string at the beginning of the filename is expected). This includes a list of all available properties and methods for the Project, Macro, Task, and Connection classes at the end of the document.
+Succinct documentation in PDF format of all datastar library functionality can be downloaded as the datastar library PDF (please note that the long character string at the beginning of the filename is expected). This includes a list of all available properties and methods for the Project, Macro, Task, and Connection classes at the end of the document.
 All Python code that is shown in the screenshots throughout this documentation is available in the Appendix, so that you can copy-paste from there if you want to run the exact same code in your own Python environment and/or use these as jumping off points for your own scripts.
 If you have reviewed the “Setup: Python Scripts for Cosmic Frog and DataStar” article and are set up with your local or online Python environment, we are ready to dive in! First, we will see how we can interrogate existing projects and macros using Python and the datastar library. We want to find out which DataStar projects are already present in the user’s Optilogic account.
 Once the parentheses are typed, hover text comes up with information about this function. It tells us that the outcome of this method will be a list of strings, and the description of the method reads “Retrieve all project names visible to the authenticated user”. Most methods will have similar hover text describing the method, the arguments it takes and their default values, and the output format.
@@ -29181,8 +29222,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Thank you for using the most powerful Supply Chain Design software in the galaxy (I mean, as far as we know).
 To see the highlights of the software please watch the following video.
 
@@ -29205,8 +29248,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Watch the video to learn how to import, export, geocode, and work with data within Cosmic Frog:
 If you want to follow along, please download the data set available here:
 Build Your First Cosmic Frog Model
@@ -29367,8 +29412,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -29389,8 +29436,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -29411,8 +29460,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -29433,8 +29484,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -29455,8 +29508,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -29477,8 +29532,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -29499,8 +29556,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -29521,8 +29580,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---

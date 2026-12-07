@@ -21,8 +21,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -402,7 +404,6 @@ If you have any questions or concerns about this upcoming Anura upgrade, please 
 ## Anura 2.8 Upgrade Information | Optilogic
 **URL:** https://optilogic.com/resources/help-center/docs/anura-2-8-upgrade-information
 
-Anura 2.8 Upgrade Information
 With the 2.8 version of Anura there are quite a few new tables and columns being added, along with a small number of existing columns that have been renamed. These updates enable new features including, but not limited to, the following:
 - Time window support for HOPPER
 - Detailed rate structures for HOPPER
@@ -442,7 +443,8 @@ HOPPER Enhancements
   - Transportation Tour Summary
   - Transportation Validation Report
 NEO Enhancements
-
+- Demand Origin Constraints
+  
 …（省略）
 
 
@@ -535,8 +537,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Watch the video to learn how to create, manage and hyperscale scenarios:
 
 
@@ -601,7 +605,6 @@ Complex optimization models may require more CPU cores to solve quickly and larg
 ## Comparing Cosmic Frog to Other Supply Chain Design Software | Optilogic
 **URL:** https://optilogic.com/resources/help-center/docs/comparing-cosmic-frog-to-other-supply-chain-design-software
 
-Comparing Cosmic Frog to Other Supply Chain Design Software
 If this isn’t your first time using a supply chain design software, then take heart: the transition to Cosmic Frog is a smooth one. There are a few key differences worth noting below:
 Similar functionality but with different table names
 Most of these changes will be self-explanatory – if you used to write Customer Sourcing Policies you will now put similar data in a table called Customer Fulfillment Policies. Others may become easier to see over time — instead of many tables to create process logic you can enter everything you need in one table.
@@ -613,7 +616,6 @@ Do you really need a corresponding transportation policy for every sourcing poli
 We put the power in you, the user’s, hands. Simply change the lane creation rule and you can ensure that your model builds and solves the way you want.
 Similar tables, but they work a bit differently
 We split inventory policies into three sections because we believe there is a lot going on when you process how to model inventory in your models, especially when you process inventory in simulation. Other than that, we cleaned up the table structure, why enter data in multiple tables if you don’t need to? Where possible we streamlined the table structure to make it easier to enter your data.
-Comparing Cosmic Frog to Other Supply Chain Design Software
 If this isn’t your first time using a supply chain design software, then take heart: the transition to Cosmic Frog is a smooth one. There are a few key differences worth noting below:
 Similar functionality but with different table names
 Most of these changes will be self-explanatory – if you used to write Customer Sourcing Policies you will now put similar data in a table called Customer Fulfillment Policies. Others may become easier to see over time — instead of many tables to create process logic you can enter everything you need in one table.
@@ -622,7 +624,9 @@ Suppliers
 Have you ever wanted to put a site in your model and distinguish whether you owned the site or not? Have you ever wanted to make clear what you own and what you outsource? If so, the suppliers tables are for you:
 Policy Selection
 Do you really need a corresponding transportation policy for every sourcing policy and vice versa? Did you know that by doing so you actually making the model take longer to build and solve? Have you ever built a model that was infeasible because you forgot to add a policy?
-We put the power in you, the user’s, hands. Simply change the lane creation rule and you can e
+We put the power in you, the user’s, hands. Simply change the lane creation rule and you can ensure that your model builds and solves the way you want.
+Similar tables, but they work a bit differently
+We split inven
 …（省略）
 
 
@@ -720,8 +724,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Watch the video to learn how to connect your data tool of choice directly to your Optilogic model:
 
 
@@ -1174,13 +1180,13 @@ Now, go to the Projects tab, and click on the “Import Historical Shipments” 
 In this quick start guide we will walk-through importing a CSV file into the Project Sandbox of a DataStar project. The steps involved are:
 - Creating a CSV Data Connection
 - Adding an Import Task that takes the data from the CSV file and imports it into the Project Sandbox through a Macro
-Our example CSV file is one that contains historical shipments from May 2024 through August 2025. There are 42,656 records in this Shipments.csv file, and if you want to follow along with the steps below you can download a zip-file containing it here (please note that the long character string at the beginning of the zip's file name is expected).
+Our example CSV file is one that contains historical shipments from May 2024 through August 2025. There are 42,656 records in this Shipments.csv file, and if you want to follow along with the steps below you can download a zip-file containing it as Shipments.zip (please note that the long character string at the beginning of the zip's file name is expected).
 Open the DataStar application on the Optilogic platform and click on the Create Data Connection button in the toolbar at the top:
 In the Create Data Connection form that comes up, enter the name for the data connection, optionally add a description, and select CSV Files from the Connection Type drop-down list:
 If your CSV file is not yet on the Optilogic platform, you can drag and drop it onto the “Drag and drop” area of the form to upload it to the /My Files/DataStar folder. If it is already on the Optilogic platform or after uploading it through the drag and drop option, you can select it in the list of CSV files. Once selected it becomes greyed out in the list to indicate it is the file being used; it is also pinned at the top of the list with darker background shade so users know without scrolling which file is selected. Note that you can filter this list by typing in the Search box to quickly find the desired file. Once the file is selected, users can optionally configure additional settings available on the right-hand side of the form, see the CSV File Data Connection help center article for details on these configuration options. Finally, clicking on the Add Connection button will create the CSV connection:
 After creating the connection, the Data Connections tab on the DataStar start page will be active, and it shows the newly added CSV connection at the top of the list (note the connections list is shown in list view here; the other option is card view):
 You can either go into an existing DataStar project or create a new one to set up a Macro that will import the data from the Historical Shipments CSV connection we just set up. For this example, we create a new project by clicking on the Create Project button in the toolbar at the top when on the start page of DataStar. Enter the name for the project, optionally add a description, change the appearance of the project if desired by clicking on the Edit button, and then click on the Add Project button:
-After the project is created, the Projects tab will be shown on the DataStar start page. Click on the newly created project to open it in DataStar. Inside DataStar, you can either click on the Create Macro button in the toolbar at the top or the Create a Macro button in the center part of the application (the Macro Canvas) to create a new macro which will then be l
+After the project is created, the Projects tab will be shown on the DataStar start page. Click on the newly created project to open it in DataStar. Inside DataStar, you can either click on the Create Macro button in the toolbar at the top or the Create a Macro button in the center part of the application (the Macro Canvas) to create a new macro which wi
 …（省略）
 
 
@@ -1216,7 +1222,7 @@ Now, we move on to chatting with Ada in the next generation Optilogic platform a
 **URL:** https://optilogic.com/resources/help-center/docs/datastar-quick-start-updating-data
 
 In this quick start guide we will walk through the steps of modifying data in a table in the Project Sandbox using Update tasks. These changes can either be made to all records in a table or a subset based on a filtering condition. Any PostgreSQL function can be used when configuring the update statements and conditions of Update tasks.
-This quick start guide builds upon a previous one where unique customers were created from historical shipments using a Leapfrog-generated Run SQL task. Please follow the steps in that quick start guide first if you want to follow along with the steps in this one. The starting point for this quick start is therefore a project named “Import Historical Shipments”, which contains a macro called Import Shipments. This macro has an Import task and a Run SQL task. The project has a Historical Shipments data connection of type = CSV, and the Project Sandbox contains 2 tables named rawshipments (42,656 records) and customers (1,333 records). Note that if you also followed one of the other quick start guides on exporting data to a Cosmic Frog model (see here), your project will also contain an Export task, and a Cosmic Frog data connection; you can still follow along with this quick start guide too.
+This quick start guide builds upon a previous one where unique customers were created from historical shipments using a Leapfrog-generated Run SQL task. Please follow the steps in that quick start guide first if you want to follow along with the steps in this one. The starting point for this quick start is therefore a project named “Import Historical Shipments”, which contains a macro called Import Shipments. This macro has an Import task and a Run SQL task. The project has a Historical Shipments data connection of type = CSV, and the Project Sandbox contains 2 tables named rawshipments (42,656 records) and customers (1,333 records). Note that if you also followed one of the other quick start guides on exporting data to a Cosmic Frog model (see DataStar Quick Start: Export Data to a Cosmic Frog Model), your project will also contain an Export task, and a Cosmic Frog data connection; you can still follow along with this quick start guide too.
 The steps we will walk through in this quick start guide are:
 - Adding an Update task
 - Configuring the Update Statement in an Update Task – this is where we indicate what modifications we want to make to the data.
@@ -1226,8 +1232,7 @@ If we want ordering customer names alphabetically to result in an order that is 
 - Remove the “CZ” prefix.
 - Add leading zeroes so that the number part of the customer name consists of 4 digits (“left pad”).
 - Add “Cust_” as the prefix.
-Let us add the first Update task to our Import Shipments macro:
-- From the Tasks tab to the r
+Let us add the first Update task to our I
 …（省略）
 
 
@@ -2103,7 +2108,7 @@ The Scenario drop-down (top of module) provides quick access to common actions:
 
 
 ---
-## Getting Started with the Optilogic MCP Connector in Claude | Optilogic
+## Getting Started with the Optilogic MCP Connector in Claude | Optilogic
 **URL:** https://optilogic.com/resources/help-center/docs/getting-started-with-the-ada-claude-connector
 
 This documentation details how to connect and disconnect the Optilogic MCP connector using Claude. To learn more about the Optilogic MCP Connector, please see The Optilogic MCP Connector Help Center article. It includes an explanation of what the connector is, how it can be used, example prompts, best practices, data handling and security details, and troubleshooting pointers.
@@ -2176,7 +2181,7 @@ Once the Explorer is open, your screen will look similar to the following screen
 
 
 ---
-## Getting Started with the Optilogic MCP Connector in ChatGPT | Optilogic
+## Getting Started with the Optilogic MCP Connector in ChatGPT | Optilogic
 **URL:** https://optilogic.com/resources/help-center/docs/getting-started-with-the-optilogic-mcp-connector-in-chatgpt
 
 This documentation details how to connect and disconnect the Optilogic MCP connector using ChatGPT. To learn more about the Optilogic MCP Connector, please see The Optilogic MCP Connector Help Center article. It includes an explanation of what the connector is, how it can be used, example prompts, best practices, data handling and security details, and troubleshooting pointers.
@@ -2216,7 +2221,8 @@ The steps to take when connecting to the Optilogic MCP Connector in Copilot are 
 - The administrator shares the link to the new agent with company employees who wish to connect to the Optilogic MCP Connector.
 - Individuals connect to the agent using the link from their IT administrator.
 These steps are covered in detail in the next sections.
-The following steps to create an MCP agent need to be completed by an IT administrator.
+Please note that both administrators and individual users will need to re-authenticate every 7 days with their Optilogic credentials to keep using the connector.
+The following steps to create an MCP agent need to be completed by an IT administrator. Note that the administrator will need to have their own (free) Optilogic account to authenticate as part of step 2. This account can be created here. Detailed instructions for account creation can be found in the How to Create an Optilogic Account documentation.
 Navigate to Copilot Studio (https://copilotstudio.microsoft.com/), and Open the Agents page. Then, choose New Agent:
 Provide a name for your agent, for example, Optilogic MCP.
 Choose a model to leverage from the drop-down list. As of August 2026, GPT 5.6 Reasoning works well; other models may work fine too. Once you have chosen your model, open the Tools menu by clicking on the plus button to the right:
@@ -2226,13 +2232,11 @@ In the Add MCP server form that comes up, enter the following:
 - Server description: Optilogic MCP Connector
 - Server URL: https://mcp.optilogic.app/mcp‍
 - Authentication: OAuth 2.0
-Once added, provide some basic instructions for the agent such as “You are an agent designed to assist with Ada in the Optilogic platform.”.
+Once everything is filled out and submitted, you will be redirected and asked to authenticate with your Optilogic account credentials.
+Next, provide some basic instructions for the agent such as “You are an agent designed to assist with Ada in the Optilogic platform.”.
 Save and publish the agent. The Save button is just left of the publish button; next, click on Publish. Upon publishing a window will pop up with final settings. Be sure to check the box to make the agent available in Microsoft 365 Copilot:
 Still on the same form, click on the Availability options button, scroll to the bottom of the menu, and click on the Share Agent button to choose which users can access the agent. Alternatively, you can select the Share Agent button and enable end-user access for all users in the organization:
-Finally, you will need to associate a Microsoft Power Platform billing profile to agents created in Copilot Studio for the agent to function. Copilot agents require credits separate from end-user Copilot licensing. To explore current offerings from Microsoft and manage billing profiles, please see this webpage.
-Once IT creates the agent on your company’s Copilot account, they can share a link with you to the new agent, which will look similar to the next screenshot. Click on the Open button.
-The agent will be added to your Copilot account to chat with – notice it under Agents in the left pane:
-Start a chat with the agent and prompt it to connect to you
+Finally, you will need to associate a Microsoft Power Platform billing profile to agents created in Copilo
 …（省略）
 
 
@@ -2616,8 +2620,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 There are four main methods for adding data to Atlas:
 1. Drag/Drop
 2. Upload tool
@@ -2705,8 +2711,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Watch the video for an introduction to the features and functions of the Optilogic Intelligent Greenfield (Triad) engine.
 
 
@@ -2744,8 +2752,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -3035,8 +3045,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Before you get started in Cosmic Frog watch this short video to learn how to navigate the software.
 
 
@@ -3058,8 +3070,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -3080,8 +3094,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 To help familiarize you with our product we have created the following video.
 
 
@@ -3190,8 +3206,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Thank you for using the most powerful supply chain design software in the galaxy (I mean, as far as we know).
 To see the highlights of the software please watch the following video.
 
@@ -3308,8 +3326,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Running a model is simple and easy. Just click the run button and watch your Python model execute. Watch the video to learn more.
 To leverage the power of hyperscaling, click the “Run as Job” button.
 
@@ -3432,10 +3452,10 @@ Instead of going into the applications themselves to build and run supply chain 
 - DataStar – connecting to data sources, building macros from tasks chained together and running these macros.
 In this documentation we cover the basics of getting yourself set up so you can take advantage of these Python scripting libraries, both on a local computer and on the Optilogic platform leveraging the Lightning Editor application. More specific details for the cosmicfrog and datastar libraries, including examples and end-to-end scripts, are detailed in the following Help Center articles and library specifications:
 - Using the Cosmic Frog Python Library Help Center article, which includes a great, succinct video overview with examples of using the cosmicfrog Python library.
-- Documentation in PDF format of all cosmicfrog library functionality can be downloaded here (please note that the long character string at the beginning of the filename is expected).
+- Documentation in PDF format of all cosmicfrog library functionality can be downloaded as the cosmicfrog library PDF (please note that the long character string at the beginning of the filename is expected).
 - DataStar:
 - Using the DataStar Python Library Help Center article, which covers the main features of the datastar Python library using multiple examples.
-- Documentation in PDF format of all datastar library functionality can be downloaded here (please note that the long character string at the beginning of the filename is expected).
+- Documentation in PDF format of all datastar library functionality can be downloaded as the datastar library PDF (please note that the long character string at the beginning of the filename is expected).
 Working with Python Locally
 Working locally with Python scripts has the advantage that you can make use of code completion features which may include text auto-completion, showing what arguments functions need, catching incorrect syntax/names, etc. An example set up to achieve this is for example one where Python, Visual Studio Code, and an IntelliSense extension package for Python for Visual Studio Code are installed locally:
 - Visual Studio Code can be downloaded and installed from the “Download for Windows Stable Build” button on the https://code.visualstudio.com/ website or from the Microsoft store
@@ -3443,7 +3463,7 @@ Working locally with Python scripts has the advantage that you can make use of c
 - If you are unsure Python is already installed on your computer, press the Windows key or click on the Start button to open the Start menu. Type “python” and if it is installed, it will show up as the best match, from which you can also tell the version number.
 - Again, if asked to add to the PATH variable, say yes or check the box to do so
 Installing the Required Python Libraries
-Once you are set up locally and are starting to work with Python scripts in V
+Once you are set up locally a
 …（省略）
 
 
@@ -3559,13 +3579,12 @@ The Big Idea
 Ada knows your models and is the supply chain modeling expert; the AI Agent knows everything else. Use Ada for model truth, and the agent to complement and shape that truth into analysis, documents, and decisions.
 Quick Start
 - Add the Optilogic connector to the AI Agent you are using and authenticate with your Optilogic account. When prompted for the MCP Connector URL, enter: https://mcp.optilogic.app/mcp. Direct links to set up a (custom) connector for the AI Agents that currently support the Optilogic MCP Connector are:
-- Copilot: receive link from your IT Administrator, see detailed instructions here
 - In a chat with your AI Agent, ask it to list the databases in your Optilogic account to confirm the connection.
 - Tell the agent which database(s) (Cosmic Frog models, DataStar projects, or other Postgres databases) you want to work with, by name. If you are unsure, just state your question and the agent can help you identify which database(s) will help answer.
 - Ask your question or describe your task in plain language. The agent will start an Ada session, attach the right database(s), and relay your prompt.
 - Review Ada's answer, ask follow-up questions, and — when you are ready — ask to turn the findings into a document, spreadsheet, deck, or living dashboard.
 - Revisit or continue conversations anytime, plus you can see (and continue) these interactions with Ada and any work done by Ada on the Optilogic platform.
-Detailed step-by-ste
+Detailed step-by-step instructions for Claude, ChatGPT, and Copilot, including screenshots, can be foun
 …（省略）
 
 
@@ -3891,7 +3910,7 @@ Severity 3 records can also be instances where model infeasibility can be detect
 
 
 ---
-## Update connection string information for third-party tools (Alteryx, Tableau, PowerBI…) | Optilogic
+## Update Connection Strings for Third-Party Tools | Optilogic
 **URL:** https://optilogic.com/resources/help-center/docs/update-connection-string-information-for-third-party-tools-alteryx-tableau-powerbi
 
 ‘Connection Info’ is required when connecting 3rd party tools such as Alteryx, Tableau, PowerBI, etc. to Cosmic Frog.
@@ -4043,8 +4062,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Please feel free to download the Cosmic Frog Python Library PDF file. Please note that this library requires Python 3.11.
 You can also reference the video shown below that covers an overview on scripting within Cosmic Frog.
 
@@ -4056,14 +4077,14 @@ You can also reference the video shown below that covers an overview on scriptin
 DataStar users can take advantage of the datastar Python library, which gives users access to DataStar projects, macros, tasks, and connections through Python scripts. This way users can build, access, and run their DataStar workflows programmatically. The library can be used in a user’s own Python environment (local or on the Optilogic platform), and it can also be used in Run Python tasks in a DataStar macro.
 In this documentation we will cover how to use the library through multiple examples. At the end, we will step through an end-to-end script that creates a new project, adds a macro to the project, and creates multiple tasks that are added to the macro. The script then runs the macro while giving regular updates on its progress.
 Before diving into the details of this article, it is recommended to read this “Setup: Python Scripts for Cosmic Frog and DataStar” article first; it explains what users need to do in terms of setup before they can run Python scripts using the datastar library. To learn more about the DataStar application itself, please see these articles on Optilogic’s Help Center.
-Succinct documentation in PDF format of all datastar library functionality can be downloaded here (please note that the long character string at the beginning of the filename is expected). This includes a list of all available properties and methods for the Project, Macro, Task, and Connection classes at the end of the document.
+Succinct documentation in PDF format of all datastar library functionality can be downloaded as the datastar library PDF (please note that the long character string at the beginning of the filename is expected). This includes a list of all available properties and methods for the Project, Macro, Task, and Connection classes at the end of the document.
 All Python code that is shown in the screenshots throughout this documentation is available in the Appendix, so that you can copy-paste from there if you want to run the exact same code in your own Python environment and/or use these as jumping off points for your own scripts.
 If you have reviewed the “Setup: Python Scripts for Cosmic Frog and DataStar” article and are set up with your local or online Python environment, we are ready to dive in! First, we will see how we can interrogate existing projects and macros using Python and the datastar library. We want to find out which DataStar projects are already present in the user’s Optilogic account.
 Once the parentheses are typed, hover text comes up with information about this function. It tells us that the outcome of this method will be a list of strings, and the description of the method reads “Retrieve all project names visible to the authenticated user”. Most methods will have similar hover text describing the method, the arguments it takes and their default values, and the output format.
 Now that we have a variable that contains the list of DataStar projects in the user account, we want to view the value of this variable:
 - To view the list of projects, we add a simple print statement to print the value of the project_list variable.
 - We can run this small script by clicking on the play button at the top right of the script.
-- The output of the print statement will appear in the terminal at the bottom of the code editor, and we see that this user has 5 DataStar projects in t
+- The output of the print statement will appear in the terminal at the bottom of the code editor, and we see that this user has 5
 …（省略）
 
 
@@ -4173,8 +4194,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Thank you for using the most powerful Supply Chain Design software in the galaxy (I mean, as far as we know).
 To see the highlights of the software please watch the following video.
 
@@ -4197,8 +4220,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 Watch the video to learn how to import, export, geocode, and work with data within Cosmic Frog:
 If you want to follow along, please download the data set available here:
 Build Your First Cosmic Frog Model
@@ -4344,8 +4369,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -4366,8 +4393,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -4388,8 +4417,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -4410,8 +4441,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -4432,8 +4465,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -4454,8 +4489,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -4476,8 +4513,10 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
 
 
 ---
@@ -4498,5 +4537,7 @@ Attend in-person events, live training, and webinars, or catch sessions on deman
 Find step-by-step guides, FAQs, and support.
 Access our full library of guides, case studies, and tools to help you succeed.
 Connect with Optilogic peers, exchange insights, and accelerate supply chain success.
+See what's New at Optilogic
 Stay updated on the latest from Optilogic.
 Find step-by-step guides, FAQs, and support.
+See what's New at Optilogic
