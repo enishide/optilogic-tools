@@ -27538,6 +27538,9 @@ Account / Teams
 Data
 Reminder
 A database can be any Cosmic Frog model, DataStar project, or other Postgres database present in the user’s Optilogic account.
+DataStar
+Jobs and Logs
+Studio Apps
 Example Prompts by Use Case
 The prompts below are starting points — swap in your own model names, regions, priorities, etc.
 Getting Oriented
@@ -27684,6 +27687,9 @@ Account / Teams
 Data
 Reminder
 A database can be any Cosmic Frog model, DataStar project, or other Postgres database present in the user’s Optilogic account.
+DataStar
+Jobs and Logs
+Studio Apps
 Example Prompts by Use Case
 The prompts below are starting points — swap in your own model names, regions, priorities, etc.
 Getting Oriented
